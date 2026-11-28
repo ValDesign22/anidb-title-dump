@@ -498140,6 +498140,26 @@
     ]
   },
   {
+    "id": 20575,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Otaku Tomodachi to no Sex wa Saikou ni Kimochi Ii The Animation"
+      },
+      {
+        "type": 6,
+        "language": "ja",
+        "title": "OVA オタク友達とのセックスは最高に気持ちいい THE ANIMATION"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "オタク友達とのセックスは最高に気持ちいい THE ANIMATION"
+      }
+    ]
+  },
+  {
     "id": 6972,
     "titles": [
       {
@@ -518425,7 +518445,7 @@
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Ramen Aka Neko 2"
+        "title": "Ramen Aka Neko Sono Ni"
       },
       {
         "type": 2,
@@ -518435,7 +518455,7 @@
       {
         "type": 4,
         "language": "ja",
-        "title": "ラーメン赤猫 2"
+        "title": "ラーメン赤猫 其の二"
       }
     ]
   },
