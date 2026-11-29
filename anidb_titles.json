@@ -60690,6 +60690,26 @@
     ]
   },
   {
+    "id": 20576,
+    "titles": [
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Allure of the Warring Goddess"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Ao Feng"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "傲风"
+      }
+    ]
+  },
+  {
     "id": 19116,
     "titles": [
       {
@@ -62106,6 +62126,11 @@
         "type": 4,
         "language": "en",
         "title": "Am I Actually the Strongest?"
+      },
+      {
+        "type": 2,
+        "language": "pl",
+        "title": "Czy serio jestem najsilniejszy?"
       },
       {
         "type": 4,
@@ -78641,6 +78666,11 @@
         "type": 4,
         "language": "en",
         "title": "The Apothecary Diaries (2026)"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "药屋少女的呢喃 第三季"
       },
       {
         "type": 4,
@@ -420981,6 +421011,11 @@
         "type": 1,
         "language": "x-jat",
         "title": "Paris ni Saku Etoile"
+      },
+      {
+        "type": 2,
+        "language": "x-unk",
+        "title": "Samurai Ballerina - L’étoile de Paris en fleur -"
       },
       {
         "type": 3,
