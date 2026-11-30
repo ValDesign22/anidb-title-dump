@@ -60698,9 +60698,14 @@
         "title": "Allure of the Warring Goddess"
       },
       {
-        "type": 1,
+        "type": 2,
         "language": "x-zht",
         "title": "Ao Feng"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Aofeng"
       },
       {
         "type": 4,
@@ -213666,6 +213671,11 @@
         "type": 2,
         "language": "x-jat",
         "title": "Mikadono Sanshimai wa Angai, Choroi."
+      },
+      {
+        "type": 3,
+        "language": "x-unk",
+        "title": "MikaShimai"
       },
       {
         "type": 4,
@@ -581131,6 +581141,26 @@
         "type": 4,
         "language": "ja",
         "title": "海ひこ山ひこ"
+      }
+    ]
+  },
+  {
+    "id": 20577,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Umineko no Naku Koro ni (Shinsaku Animation)"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Umineko: When They Cry (New Animation)"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "うみねこのなく頃に (新作アニメーション)"
       }
     ]
   },
