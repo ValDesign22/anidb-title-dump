@@ -1723,6 +1723,11 @@
         "title": "Potiondanomi de Ikinobimasu!"
       },
       {
+        "type": 2,
+        "language": "pl",
+        "title": "Przeżyję dzięki miksturom!"
+      },
+      {
         "type": 4,
         "language": "de",
         "title": "Tränke sind mein Lebenselixier!"
@@ -3388,11 +3393,6 @@
         "title": "Evangelion 3.0"
       },
       {
-        "type": 4,
-        "language": "de",
-        "title": "Evangelion 3.33: You can (not) redo"
-      },
-      {
         "type": 1,
         "language": "x-jat",
         "title": "Evangelion Shin Gekijouban: Q"
@@ -3426,6 +3426,11 @@
         "type": 2,
         "language": "en",
         "title": "Evangelion: 3.0 You Can (Not) Redo."
+      },
+      {
+        "type": 4,
+        "language": "de",
+        "title": "Evangelion: 3.33 - You can (not) redo"
       },
       {
         "type": 4,
@@ -19318,7 +19323,7 @@
     "id": 20056,
     "titles": [
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "A Boy with Gundam"
       },
@@ -98004,12 +98009,12 @@
       },
       {
         "type": 4,
-        "language": "en",
-        "title": "Mononoke The Movie"
+        "language": "fi",
+        "title": "Mononoke The Movie: The Phantom in the Rain"
       },
       {
         "type": 4,
-        "language": "fi",
+        "language": "en",
         "title": "Mononoke The Movie: The Phantom in the Rain"
       },
       {
@@ -164425,6 +164430,36 @@
     ]
   },
   {
+    "id": 20578,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Celestial Above All 2"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Celestial Above All 2nd Season"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Celestial Above All Season 2"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Ling Tian Du Zun Di Er Ji"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "凌天独尊 第二季"
+      }
+    ]
+  },
+  {
     "id": 19393,
     "titles": [
       {
@@ -217240,7 +217275,7 @@
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Naedoko Demon`s Ground"
+        "title": "Naedoko Demon`s Ground: Naraku no Harami Hime"
       },
       {
         "type": 2,
@@ -217250,7 +217285,7 @@
       {
         "type": 4,
         "language": "ja",
-        "title": "苗床デモンズグラウンド"
+        "title": "苗床デモンズグラウンド～奈落の孕姫～"
       }
     ]
   },
@@ -361585,7 +361620,7 @@
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Ore wa Kanojo o Shinjiteru!"
+        "title": "Ore wa Kanojo o Shinjiteru! Second Virgin"
       },
       {
         "type": 2,
