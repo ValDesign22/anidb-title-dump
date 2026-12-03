@@ -109065,21 +109065,6 @@
     ]
   },
   {
-    "id": 19733,
-    "titles": [
-      {
-        "type": 1,
-        "language": "en",
-        "title": "BanG Dream! It`s MyGO!!!!! Movie"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "劇場版 バンドリ！It`s MyGO!!!!!"
-      }
-    ]
-  },
-  {
     "id": 17438,
     "titles": [
       {
@@ -141598,7 +141583,7 @@
     "id": 12474,
     "titles": [
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Boro the Caterpillar"
       },
@@ -164441,6 +164426,11 @@
         "type": 2,
         "language": "en",
         "title": "Celestial Above All 2nd Season"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Celestial Above All S2"
       },
       {
         "type": 2,
@@ -222915,6 +222905,26 @@
     ]
   },
   {
+    "id": 20579,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Detective Conan: The Two Great Detectives"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Meitantei Conan: Futari no Sherlock"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "名探偵コナン ふたりの名探偵"
+      }
+    ]
+  },
+  {
     "id": 19011,
     "titles": [
       {
@@ -273525,7 +273535,7 @@
       {
         "type": 2,
         "language": "en",
-        "title": "Fighter of the Destiny SS1"
+        "title": "Fighter of the Destiny S1"
       },
       {
         "type": 4,
@@ -293213,14 +293223,14 @@
         "title": "Gangrape School"
       },
       {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Rinkan Gakuen"
-      },
-      {
         "type": 6,
         "language": "x-jat",
         "title": "Rinkan Gakuen: \"Yamete! ...Okaasan, Minaide!\""
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Rinkan Gakuen: Shojo to Jukuzuma no Misao o Fuminijire!"
       },
       {
         "type": 2,
@@ -293228,14 +293238,14 @@
         "title": "윤간학원"
       },
       {
-        "type": 4,
-        "language": "ja",
-        "title": "輪奸学園"
-      },
-      {
         "type": 6,
         "language": "ja",
         "title": "輪奸学園 「やめてっ! ...お母さん, 見ないで!」"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "輪奸学園 処女と熟妻の操を踏みにじれ!"
       },
       {
         "type": 4,
@@ -297311,6 +297321,21 @@
         "type": 4,
         "language": "ja",
         "title": "劇場版アルゴナビス 流星のオブリガート"
+      }
+    ]
+  },
+  {
+    "id": 19733,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Gekijouban Bang Dream! It`s MyGo!!!!!"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "劇場版 BanG Dream! It`s MyGO!!!!!"
       }
     ]
   },
@@ -362318,7 +362343,7 @@
     "id": 18154,
     "titles": [
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "I`ll Become a Villainess Who Goes Down in History"
       },
@@ -387691,6 +387716,26 @@
         "type": 4,
         "language": "ja",
         "title": "蛙は蛙"
+      }
+    ]
+  },
+  {
+    "id": 20580,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Kaette Kita Gegege no Kitarou: Hyaku Ichi Monogatari"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Return of Spooky Kitarou: The 101st Tale"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "帰ってきたゲゲゲの鬼太郎 百壱物語"
       }
     ]
   },
@@ -437908,6 +437953,11 @@
     "id": 20516,
     "titles": [
       {
+        "type": 2,
+        "language": "x-zht",
+        "title": "Luo Xiao Hei Zhanji (2026)"
+      },
+      {
         "type": 1,
         "language": "x-zht",
         "title": "Luo Xiaohei Zhanji (2026)"
@@ -437916,6 +437966,11 @@
         "type": 2,
         "language": "x-jat",
         "title": "Luo Xiaohei Zhanji: Xueqian Pian"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "The Legend of Luoxiaohei Preschool Arc"
       },
       {
         "type": 4,
@@ -559275,6 +559330,51 @@
     ]
   },
   {
+    "id": 20476,
+    "titles": [
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Supreme of All Realms"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Wan Jie Zhizun"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "万界至尊"
+      }
+    ]
+  },
+  {
+    "id": 20477,
+    "titles": [
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Supreme of All Realms (2023)"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Wan Jie Zhizun Di Er Ji"
+      },
+      {
+        "type": 2,
+        "language": "zh-Hans",
+        "title": "万界至尊 第三季"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "万界至尊 第二季"
+      }
+    ]
+  },
+  {
     "id": 3962,
     "titles": [
       {
@@ -585816,36 +585916,6 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "万界仙踪 第五季"
-      }
-    ]
-  },
-  {
-    "id": 20476,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-zht",
-        "title": "Wan Jie Zhizun"
-      },
-      {
-        "type": 4,
-        "language": "zh-Hans",
-        "title": "万界至尊"
-      }
-    ]
-  },
-  {
-    "id": 20477,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-zht",
-        "title": "Wan Jie Zhizun Di Er Ji"
-      },
-      {
-        "type": 4,
-        "language": "zh-Hans",
-        "title": "万界至尊 第二季"
       }
     ]
   },
