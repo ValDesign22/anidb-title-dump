@@ -45810,7 +45810,7 @@
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Gogo no Kouchou: Junai Mellow yori"
+        "title": "Gogo no Kouchou: Jun`ai Mellow yori"
       },
       {
         "type": 2,
@@ -77278,6 +77278,11 @@
         "title": "Attack on Titan OAD"
       },
       {
+        "type": 4,
+        "language": "fr",
+        "title": "L`Attaque des Titans (OAD)"
+      },
+      {
         "type": 1,
         "language": "x-jat",
         "title": "Shingeki no Kyojin OAD"
@@ -83314,7 +83319,7 @@
       },
       {
         "type": 4,
-        "language": "zh-Hans",
+        "language": "zh-Hant",
         "title": "鯉氏偵探事務所"
       },
       {
@@ -86200,7 +86205,7 @@
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Jinzou Konchuu Kabutoborg VxV"
+        "title": "Jinzou Konchuu Kabutoborg Victory x Victory"
       },
       {
         "type": 3,
@@ -86220,7 +86225,7 @@
       {
         "type": 4,
         "language": "ja",
-        "title": "人造昆虫カブトボーグ VxV"
+        "title": "人造昆虫カブトボーグ V×V"
       }
     ]
   },
@@ -102821,21 +102826,6 @@
         "type": 4,
         "language": "zh",
         "title": "白蛇传之白素贞"
-      }
-    ]
-  },
-  {
-    "id": 18983,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-zht",
-        "title": "Bai She: Fusheng"
-      },
-      {
-        "type": 4,
-        "language": "zh-Hans",
-        "title": "白蛇：浮生"
       }
     ]
   },
@@ -202300,36 +202290,6 @@
     ]
   },
   {
-    "id": 7904,
-    "titles": [
-      {
-        "type": 3,
-        "language": "x-jat",
-        "title": "dacapo (2010)"
-      },
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "T.P. Sakura: Time Paladin Sakura"
-      },
-      {
-        "type": 2,
-        "language": "ja",
-        "title": "T.P.さくら ~タイムパラディンさくら~"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "T.P.さくら 時空樹防衛戦"
-      },
-      {
-        "type": 2,
-        "language": "ru",
-        "title": "Х.В. Сакура: Хранительница Времени Сакура"
-      }
-    ]
-  },
-  {
     "id": 18927,
     "titles": [
       {
@@ -253775,6 +253735,26 @@
     ]
   },
   {
+    "id": 20582,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Eikyuu Shimei Onegaishimasu!"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Make It an Eternity"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "永久指名おねがいします!"
+      }
+    ]
+  },
+  {
     "id": 17262,
     "titles": [
       {
@@ -262160,6 +262140,26 @@
     ]
   },
   {
+    "id": 20588,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Esper Mami (2027)"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Mami the Psychic"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "エスパー魔美 (2027)"
+      }
+    ]
+  },
+  {
     "id": 6273,
     "titles": [
       {
@@ -264161,6 +264161,21 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "将夜"
+      }
+    ]
+  },
+  {
+    "id": 20584,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Evergreen"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "エバーグリーン"
       }
     ]
   },
@@ -298725,7 +298740,7 @@
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Gekijouban Katsugeki/Touken Ranbu"
+        "title": "Gekijouban Katsugeki: Touken Ranbu"
       },
       {
         "type": 3,
@@ -321010,7 +321025,7 @@
       {
         "type": 2,
         "language": "en",
-        "title": "Youths and Golden Coffin 2"
+        "title": "Youths and Golden Coffin 2 Part 2"
       },
       {
         "type": 4,
@@ -343870,26 +343885,6 @@
     ]
   },
   {
-    "id": 18431,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Hellsing Ultimate Abridged"
-      }
-    ]
-  },
-  {
-    "id": 18430,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Hellsing: The Dawn"
-      }
-    ]
-  },
-  {
     "id": 6232,
     "titles": [
       {
@@ -355478,7 +355473,7 @@
         "title": "Hoshi wo Katta Hi"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "The Day I Bought a Star"
       },
@@ -356518,7 +356513,7 @@
     "id": 4103,
     "titles": [
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "House Hunting"
       },
@@ -357745,12 +357740,32 @@
       {
         "type": 1,
         "language": "x-zht",
-        "title": "Huangshen Lu Zhi Linglong Shan"
+        "title": "Huang Shen Lu Zhi Linglong Shan"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "The Ruins of Kunlun Linglong"
       },
       {
         "type": 4,
         "language": "zh-Hans",
         "title": "荒神录之玲珑山"
+      }
+    ]
+  },
+  {
+    "id": 20586,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Huang Shen Lu Zhi Sheng Long Yan"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "荒神录之升龙宴"
       }
     ]
   },
@@ -411215,6 +411230,21 @@
     ]
   },
   {
+    "id": 20583,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashi Sugiru\" to Omotte Iru"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "声がだせない少女は『彼女が優しすぎる』と思っている"
+      }
+    ]
+  },
+  {
     "id": 10104,
     "titles": [
       {
@@ -415346,6 +415376,26 @@
         "type": 4,
         "language": "ja",
         "title": "甲虫王者ムシキング スーパーバトルムービー ~闇の改造甲虫~"
+      }
+    ]
+  },
+  {
+    "id": 20587,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Koudo ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "The Isekai Doctor"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "高度に発達した医学は魔法と区別がつかない"
       }
     ]
   },
@@ -432526,11 +432576,6 @@
         "type": 4,
         "language": "en",
         "title": "Spiritual Realm Walker"
-      },
-      {
-        "type": 2,
-        "language": "en",
-        "title": "The Spirealm Voyager"
       },
       {
         "type": 4,
@@ -465971,6 +466016,11 @@
         "type": 1,
         "language": "x-jat",
         "title": "Mizugumo Monmon"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Mon Mon the Water Spider"
       },
       {
         "type": 2,
@@ -545628,6 +545678,11 @@
         "title": "しおあま"
       },
       {
+        "type": 5,
+        "language": "ja",
+        "title": "しおたいおうのさとうさんがおれにだけあまい"
+      },
+      {
         "type": 4,
         "language": "zh-Hans",
         "title": "冷淡的佐藤同学只对我撒娇"
@@ -549126,16 +549181,6 @@
         "type": 4,
         "language": "ja",
         "title": "ウエルベールの物語 哀しみの戦士ガラハドの挽歌"
-      }
-    ]
-  },
-  {
-    "id": 18601,
-    "titles": [
-      {
-        "type": 1,
-        "language": "en",
-        "title": "sisters the last day of summer haruka"
       }
     ]
   },
@@ -553260,7 +553305,7 @@
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Soushi Souai: Junai Mellow yori"
+        "title": "Soushi Souai: Jun`ai Mellow yori"
       },
       {
         "type": 4,
@@ -560315,6 +560360,31 @@
     ]
   },
   {
+    "id": 7904,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "T.P. Sakura: Time Paladin Sakura"
+      },
+      {
+        "type": 2,
+        "language": "ja",
+        "title": "T.P.さくら ~タイムパラディンさくら~"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "T.P.さくら 時空樹防衛戦"
+      },
+      {
+        "type": 2,
+        "language": "ru",
+        "title": "Х.В. Сакура: Хранительница Времени Сакура"
+      }
+    ]
+  },
+  {
     "id": 8101,
     "titles": [
       {
@@ -561768,7 +561838,7 @@
         "title": "Takarasagashi"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Treasure Hunting"
       },
@@ -567349,11 +567419,6 @@
     "titles": [
       {
         "type": 1,
-        "language": "x-jat",
-        "title": "Tetsuryo! Meet with Tetsudou Musume"
-      },
-      {
-        "type": 2,
         "language": "x-jat",
         "title": "Tetsuryou! Meet with Tetsudou Musume"
       },
@@ -579885,6 +579950,21 @@
     ]
   },
   {
+    "id": 20585,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Uchuu Senkan Yamato: Kanketsuhen Zero - Mugen Kouro"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "宇宙戦艦ヤマト 完結編ゼロ 無限航路"
+      }
+    ]
+  },
+  {
     "id": 5073,
     "titles": [
       {
@@ -587145,6 +587225,26 @@
     ]
   },
   {
+    "id": 20581,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Wei Jiang: Xiangfu Qi Xin"
+      },
+      {
+        "type": 2,
+        "language": "zh-Hans",
+        "title": "维将 第2季"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "维将-降伏其心"
+      }
+    ]
+  },
+  {
     "id": 16744,
     "titles": [
       {
@@ -590451,21 +590551,6 @@
         "type": 4,
         "language": "ja",
         "title": "やきもち狂想曲"
-      }
-    ]
-  },
-  {
-    "id": 18322,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Yakin Byoutou Kranke"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "夜勤病棟 Ｋｒａｎｋｅ"
       }
     ]
   },
