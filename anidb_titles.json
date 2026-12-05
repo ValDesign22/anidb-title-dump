@@ -137381,6 +137381,11 @@
         "type": 4,
         "language": "ja",
         "title": "劇場版 僕の心のヤバイやつ"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "劇場版 我內心的糟糕念頭"
       }
     ]
   },
@@ -234221,6 +234226,26 @@
         "type": 4,
         "language": "ko",
         "title": "둘리의 배낭여행"
+      }
+    ]
+  },
+  {
+    "id": 20590,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Doom Breaker"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Toushin Tenseiki"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "闘神転生記"
       }
     ]
   },
@@ -552891,6 +552916,26 @@
         "type": 4,
         "language": "ja",
         "title": "シュガーバニーズ"
+      }
+    ]
+  },
+  {
+    "id": 20589,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Sotsugyou Album no Kanojo-tachi"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "The Heroines in My Graduation Albums"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "卒業アルバムの彼女たち"
       }
     ]
   },
