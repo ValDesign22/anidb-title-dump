@@ -207340,6 +207340,41 @@
     ]
   },
   {
+    "id": 20591,
+    "titles": [
+      {
+        "type": 2,
+        "language": "x-zht",
+        "title": "Dao Guiyi Xian"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Dao of the Bizarre Immortal"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Huo Wang"
+      },
+      {
+        "type": 2,
+        "language": "x-zht",
+        "title": "Huowang"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "火旺"
+      },
+      {
+        "type": 2,
+        "language": "zh-Hans",
+        "title": "道诡异仙"
+      }
+    ]
+  },
+  {
     "id": 16192,
     "titles": [
       {
@@ -313241,6 +313276,16 @@
         "type": 1,
         "language": "x-jat",
         "title": "Given: Uragawa no Sonzai"
+      },
+      {
+        "type": 2,
+        "language": "x-unk",
+        "title": "https://www.imdb.com/title/tt17079046/"
+      },
+      {
+        "type": 2,
+        "language": "x-unk",
+        "title": "https://www.themoviedb.org/movie/1507294"
       },
       {
         "type": 4,
@@ -458033,7 +458078,7 @@
     "id": 3365,
     "titles": [
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Mei and the Baby Cat Bus"
       },
