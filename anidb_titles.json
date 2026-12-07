@@ -26673,6 +26673,11 @@
         "title": "La Pequeña Sirenita"
       },
       {
+        "type": 4,
+        "language": "fr",
+        "title": "Marina, la Petite Sirène"
+      },
+      {
         "type": 3,
         "language": "x-jat",
         "title": "ningyohime"
@@ -175520,6 +175525,21 @@
     ]
   },
   {
+    "id": 20593,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Chopper`s (Season 2)"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "CHOPPER`S (シーズン2)"
+      }
+    ]
+  },
+  {
     "id": 19489,
     "titles": [
       {
@@ -253803,7 +253823,7 @@
         "title": "Eikyuu Shimei Onegaishimasu!"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Make It an Eternity"
       },
@@ -361333,7 +361353,7 @@
     "id": 19980,
     "titles": [
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season"
       },
@@ -555473,7 +555493,7 @@
         "title": "Spy x Family (2027)"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Spy x Family (2027)"
       },
@@ -562085,6 +562105,21 @@
     ]
   },
   {
+    "id": 20594,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Takopii no Genzai:  Arigatou, Mata Ashita"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "タコピーの原罪 -ありがとう, また明日-"
+      }
+    ]
+  },
+  {
     "id": 8638,
     "titles": [
       {
@@ -566373,7 +566408,7 @@
         "title": "Tenkaichi: Nihon Saikyou Bugeisha Ketteisen"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Tenkaichi: The Greatest Warrior Under the Rising Sun"
       },
@@ -581625,17 +581660,17 @@
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Undead Unluck 2"
+        "title": "Undead Unluck (2028)"
       },
       {
         "type": 2,
         "language": "en",
-        "title": "Undead Unluck 2"
+        "title": "Undead Unluck (2028)"
       },
       {
         "type": 4,
         "language": "ja",
-        "title": "アンデッドアンラック 2"
+        "title": "アンデッドアンラック (2028)"
       }
     ]
   },
