@@ -14008,6 +14008,11 @@
         "title": "Оказывается, можно стать волшебником, если хранить девственность до 30 лет"
       },
       {
+        "type": 3,
+        "language": "ja",
+        "title": "チェリまほ"
+      },
+      {
         "type": 2,
         "language": "zh-Hans",
         "title": "到了30岁还是处男，似乎会变成魔法师"
@@ -256440,6 +256445,56 @@
     ]
   },
   {
+    "id": 1934,
+    "titles": [
+      {
+        "type": 4,
+        "language": "es-419",
+        "title": "El Super Lasser"
+      },
+      {
+        "type": 4,
+        "language": "it",
+        "title": "Laserion"
+      },
+      {
+        "type": 3,
+        "language": "x-jat",
+        "title": "Laserion"
+      },
+      {
+        "type": 4,
+        "language": "es",
+        "title": "Laserion: Juegos de guerra electrónicos"
+      },
+      {
+        "type": 3,
+        "language": "x-jat",
+        "title": "Lazerion"
+      },
+      {
+        "type": 3,
+        "language": "x-jat",
+        "title": "Lezarion"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Video Senshi Laserion"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Video Warrior Laserion"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "ビデオ戦士レザリオン"
+      }
+    ]
+  },
+  {
     "id": 1981,
     "titles": [
       {
@@ -425930,51 +425985,6 @@
     ]
   },
   {
-    "id": 1934,
-    "titles": [
-      {
-        "type": 4,
-        "language": "it",
-        "title": "Laserion"
-      },
-      {
-        "type": 3,
-        "language": "x-jat",
-        "title": "Laserion"
-      },
-      {
-        "type": 4,
-        "language": "es",
-        "title": "Laserion: Juegos de guerra electrónicos"
-      },
-      {
-        "type": 3,
-        "language": "x-jat",
-        "title": "Lazerion"
-      },
-      {
-        "type": 3,
-        "language": "x-jat",
-        "title": "Lezarion"
-      },
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Video Senshi Laserion"
-      },
-      {
-        "type": 2,
-        "language": "en",
-        "title": "Video Warrior Laserion"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "ビデオ戦士レザリオン"
-      }
-    ]
-  },
-  {
     "id": 581,
     "titles": [
       {
@@ -432595,6 +432605,26 @@
     ]
   },
   {
+    "id": 20595,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Ling Cage: No Regrets"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Ling Long: Luozi Wu Hui"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "灵笼: 落子无悔"
+      }
+    ]
+  },
+  {
     "id": 16850,
     "titles": [
       {
@@ -434966,6 +434996,11 @@
         "type": 1,
         "language": "x-jat",
         "title": "Majime na Kimi ni Hamaru Karada The Animation"
+      },
+      {
+        "type": 2,
+        "language": "ko",
+        "title": "성실한 너에게 빠지는 육체"
       },
       {
         "type": 4,
@@ -490103,6 +490138,11 @@
         "title": "Ochiru Part Tsuma: Toshishita Otoko to no Jouji ni Oboreta Hate ni..."
       },
       {
+        "type": 2,
+        "language": "ko",
+        "title": "타락하는 알바 아내"
+      },
+      {
         "type": 4,
         "language": "ja",
         "title": "堕ちるパート妻 年下男との情事に溺れた果てに..."
@@ -499101,6 +499141,11 @@
         "type": 6,
         "language": "ja",
         "title": "OVA お隣の贄"
+      },
+      {
+        "type": 2,
+        "language": "ko",
+        "title": "이웃집의 산제물"
       },
       {
         "type": 4,
