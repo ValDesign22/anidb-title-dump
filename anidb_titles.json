@@ -9526,6 +9526,11 @@
         "type": 4,
         "language": "ja",
         "title": "君のことが大大大大大好きな100人の彼女 (2026)"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "超超超超超喜歡你的100個女朋友 第三季"
       }
     ]
   },
@@ -14915,6 +14920,11 @@
       {
         "type": 4,
         "language": "zh-Hans",
+        "title": "春夏秋冬代行者 春之舞"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
         "title": "春夏秋冬代行者 春之舞"
       }
     ]
@@ -98024,12 +98034,12 @@
       },
       {
         "type": 4,
-        "language": "fi",
-        "title": "Mononoke The Movie: The Phantom in the Rain"
+        "language": "en",
+        "title": "Mononoke The Movie"
       },
       {
         "type": 4,
-        "language": "en",
+        "language": "fi",
         "title": "Mononoke The Movie: The Phantom in the Rain"
       },
       {
@@ -109133,6 +109143,11 @@
         "title": "BanG Dream! ゆめ∞みた"
       },
       {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "BanG Dream！YUME∞MITA"
+      },
+      {
         "type": 2,
         "language": "ja",
         "title": "バンドリ! ゆめ∞みた"
@@ -119735,6 +119750,11 @@
       {
         "type": 2,
         "language": "zh-Hans",
+        "title": "破爛千金被姊姊的原婚約者溺愛著"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
         "title": "破爛千金被姊姊的原婚約者溺愛著"
       },
       {
@@ -184758,6 +184778,11 @@
         "title": "Clevatess II"
       },
       {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "Clevatess Ⅱ－魔獸之王與虛假的勇者傳承－"
+      },
+      {
         "type": 1,
         "language": "x-jat",
         "title": "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou"
@@ -207566,6 +207591,11 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "令和妖神斑小姐"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "令和妖神斑小姐"
       }
     ]
   },
@@ -213026,6 +213056,11 @@
         "type": 2,
         "language": "en",
         "title": "Dead Aggressor: Behind the Line"
+      },
+      {
+        "type": 2,
+        "language": "x-jat",
+        "title": "Soukyuu no Fafner Dead Aggressor - Behind the Line"
       },
       {
         "type": 1,
@@ -220856,6 +220891,11 @@
         "type": 4,
         "language": "cs",
         "title": "Záblesky zítřka"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "二十世紀電氣目錄"
       },
       {
         "type": 4,
@@ -281330,12 +281370,12 @@
       {
         "type": 4,
         "language": "ja",
-        "title": "Free Fire Daybreak"
+        "title": "Free Fire: Daybreak"
       },
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Free Fire Daybreak"
+        "title": "Free Fire: Daybreak"
       },
       {
         "type": 2,
@@ -282211,6 +282251,11 @@
         "type": 4,
         "language": "ja",
         "title": "落第賢者の学院無双 ~二度目の転生, Sランクチート魔術師冒険録~"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "落第賢者的學院無雙～第二次轉生的 S 級開外掛魔術師冒險錄～"
       }
     ]
   },
@@ -288890,17 +288935,17 @@
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Gachiakuta 2"
+        "title": "Gachiakuta (2027)"
       },
       {
         "type": 4,
         "language": "en",
-        "title": "Gachiakuta 2"
+        "title": "Gachiakuta (2027)"
       },
       {
         "type": 4,
         "language": "ja",
-        "title": "ガチアクタ 2"
+        "title": "ガチアクタ (2027)"
       }
     ]
   },
@@ -289381,6 +289426,11 @@
         "type": 4,
         "language": "ko",
         "title": "해골기사님은 지금 이세계 모험 중 Ⅱ"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "骸骨騎士大人異世界冒險中 第二季"
       },
       {
         "type": 4,
@@ -320224,6 +320274,11 @@
       },
       {
         "type": 4,
+        "language": "zh-Hant",
+        "title": "GRAND BLUE 碧藍之海 3"
+      },
+      {
+        "type": 4,
         "language": "ja",
         "title": "ぐらんぶる Season 3"
       }
@@ -322301,6 +322356,11 @@
         "type": 2,
         "language": "x-jat",
         "title": "Grow Up Show - Himawari no Circus-dan"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "Grow Up Show ～向日葵馬戲團～"
       },
       {
         "type": 1,
@@ -351431,6 +351491,11 @@
         "type": 4,
         "language": "en",
         "title": "The Shy Snow Woman and the Cursed Ring"
+      },
+      {
+        "type": 2,
+        "language": "ko",
+        "title": "낯가림 심한 미망인 설녀와 저주의 반지"
       },
       {
         "type": 2,
@@ -439894,6 +439959,11 @@
       },
       {
         "type": 4,
+        "language": "zh-Hant",
+        "title": "LV999的村民"
+      },
+      {
+        "type": 4,
         "language": "en",
         "title": "The Villager of Level 999"
       }
@@ -467106,6 +467176,11 @@
         "type": 4,
         "language": "ja",
         "title": "乙女ゲー世界はモブに厳しい世界です2"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "女性向遊戲世界對路人角色很不友好 第二季"
       }
     ]
   },
@@ -472896,6 +472971,11 @@
         "type": 4,
         "language": "ja",
         "title": "無職転生III ~異世界行ったら本気だす~"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "無職轉生～到了異世界就拿出真本事～第三季"
       }
     ]
   },
@@ -483950,6 +484030,11 @@
       {
         "type": 4,
         "language": "zh-Hans",
+        "title": "擅長逃跑的殿下 第二季"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
         "title": "擅長逃跑的殿下 第二季"
       },
       {
@@ -520363,6 +520448,11 @@
         "title": "Re:Zero - Starting Life in Another World (2018)"
       },
       {
+        "type": 4,
+        "language": "pl",
+        "title": "Re:Zero - Życie w innym świecie od zera"
+      },
+      {
         "type": 2,
         "language": "en",
         "title": "Re:ZERO -Starting Life in Another World- OVAs"
@@ -537786,6 +537876,26 @@
         "type": 4,
         "language": "ja",
         "title": "石影妖漫画譚"
+      }
+    ]
+  },
+  {
+    "id": 20596,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Sekigan, Sekiwan, Sekkyaku no Majutsushi"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "The One-Eyed, One-Armed, One-Legged Sorcerer"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "隻眼・隻腕・隻脚の魔術師"
       }
     ]
   },
@@ -571423,6 +571533,11 @@
         "title": "The World Is Dancing"
       },
       {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "THE WORLD IS DANCING 世界在起舞"
+      },
+      {
         "type": 1,
         "language": "x-jat",
         "title": "World Is Dancing"
@@ -578331,6 +578446,11 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "杖与剑的魔剑谭 第二季"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "杖與劍的魔劍譚 Season 2"
       }
     ]
   },
@@ -586936,6 +587056,11 @@
         "type": 4,
         "language": "ja",
         "title": "渡くんの××が崩壊寸前"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "渡同學的××瀕臨崩壞"
       },
       {
         "type": 4,
