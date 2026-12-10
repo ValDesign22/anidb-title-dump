@@ -121885,6 +121885,26 @@
     ]
   },
   {
+    "id": 20597,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Beyraiderz Shogun"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "BeyWarriors: BeyRaiderz"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "ベイウォーリアーズ ベイレイダーズ"
+      }
+    ]
+  },
+  {
     "id": 15032,
     "titles": [
       {
@@ -535486,6 +535506,11 @@
         "type": 1,
         "language": "x-kot",
         "title": "Secret Jouju: Byeorui Yeosin"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Secret Jouju: Guardians of Star"
       },
       {
         "type": 4,
