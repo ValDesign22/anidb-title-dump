@@ -72165,6 +72165,26 @@
     ]
   },
   {
+    "id": 20599,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Anjo the Mischievous Gal"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Yancha Gal no Anjou-san"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "やんちゃギャルの安城さん"
+      }
+    ]
+  },
+  {
     "id": 2200,
     "titles": [
       {
@@ -361980,6 +362000,51 @@
     ]
   },
   {
+    "id": 12093,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "I Want to Deliver Your Voice"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Kimi no Koe o Todoketai"
+      },
+      {
+        "type": 2,
+        "language": "x-jat",
+        "title": "Kimi no Koe wo Todoketai"
+      },
+      {
+        "type": 3,
+        "language": "x-jat",
+        "title": "Kimikoe"
+      },
+      {
+        "type": 4,
+        "language": "de",
+        "title": "Your Voice -Kimikoe-"
+      },
+      {
+        "type": 2,
+        "language": "ar",
+        "title": "أريد أن أوصل صوتك"
+      },
+      {
+        "type": 4,
+        "language": "ko",
+        "title": "너의 목소리"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "きみの声をとどけたい"
+      }
+    ]
+  },
+  {
     "id": 19189,
     "titles": [
       {
@@ -404380,46 +404445,6 @@
     ]
   },
   {
-    "id": 12093,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Kimi no Koe o Todoketai"
-      },
-      {
-        "type": 2,
-        "language": "x-jat",
-        "title": "Kimi no Koe wo Todoketai"
-      },
-      {
-        "type": 3,
-        "language": "x-jat",
-        "title": "Kimikoe"
-      },
-      {
-        "type": 4,
-        "language": "de",
-        "title": "Your Voice -Kimikoe-"
-      },
-      {
-        "type": 2,
-        "language": "ar",
-        "title": "أريد أن أوصل صوتك"
-      },
-      {
-        "type": 4,
-        "language": "ko",
-        "title": "너의 목소리"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "きみの声をとどけたい"
-      }
-    ]
-  },
-  {
     "id": 11645,
     "titles": [
       {
@@ -432706,6 +432731,11 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "灵笼: 落子无悔"
+      },
+      {
+        "type": 2,
+        "language": "zh-Hans",
+        "title": "灵笼:落子无悔"
       }
     ]
   },
@@ -455656,6 +455686,26 @@
         "type": 4,
         "language": "fr",
         "title": "Peut-être toi"
+      }
+    ]
+  },
+  {
+    "id": 20600,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Maydare Tensei Monogatari"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Tales of Reincarnation in Maydare"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "メイデーア転生物語"
       }
     ]
   },
@@ -491161,6 +491211,26 @@
         "type": 4,
         "language": "ja",
         "title": "おがみ松吾郎"
+      }
+    ]
+  },
+  {
+    "id": 20598,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Ogami Tsumiki to Ki Nichijou."
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Tsumiki Ogami`s Not-So-Ordinary Life"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "尾守つみきと奇日常."
       }
     ]
   },
