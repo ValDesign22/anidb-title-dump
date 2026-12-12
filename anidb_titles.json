@@ -32210,6 +32210,26 @@
     ]
   },
   {
+    "id": 20606,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "A Reincarnated Witch Spells Doom"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Tensei Majo wa Horobi o Tsugeru"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "転生魔女は滅びを告げる"
+      }
+    ]
+  },
+  {
     "id": 17944,
     "titles": [
       {
@@ -65246,6 +65266,11 @@
         "type": 1,
         "language": "x-zht",
         "title": "An Ling Yu Shi Di Qi"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Stitch & Ai"
       },
       {
         "type": 4,
@@ -101850,17 +101875,27 @@
     ]
   },
   {
-    "id": 20446,
+    "id": 20442,
     "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Backstage at Oushun Academy"
+      },
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Backstage at Oushun Academy"
+        "title": "Oushun Jogakuin no Danyuu"
+      },
+      {
+        "type": 2,
+        "language": "ko",
+        "title": "오우슌 사립 여학교의 남배우"
       },
       {
         "type": 4,
         "language": "ja",
-        "title": "Oushun Jogakuin no Danyuu"
+        "title": "桜春女学院の男優"
       }
     ]
   },
@@ -119788,14 +119823,9 @@
     "id": 14373,
     "titles": [
       {
-        "type": 3,
+        "type": 2,
         "language": "en",
         "title": "Beryl and Sapphire"
-      },
-      {
-        "type": 2,
-        "language": "x-unk",
-        "title": "https://www.imdb.com/title/tt35634364/?ref_=fn_t_1"
       },
       {
         "type": 2,
@@ -125720,6 +125750,21 @@
     ]
   },
   {
+    "id": 20602,
+    "titles": [
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "BIOHAZARD fragments"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Biohazard: Fragments"
+      }
+    ]
+  },
+  {
     "id": 17859,
     "titles": [
       {
@@ -129851,6 +129896,26 @@
         "type": 4,
         "language": "ja",
         "title": "黒の栖[クロノス]"
+      }
+    ]
+  },
+  {
+    "id": 20605,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Black Night Parade"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Black Night Parade"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "ブラックナイトパレード"
       }
     ]
   },
@@ -339545,6 +339610,21 @@
     ]
   },
   {
+    "id": 20603,
+    "titles": [
+      {
+        "type": 4,
+        "language": "en",
+        "title": "He Does a Body Good"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Karada ni Ii Otoko"
+      }
+    ]
+  },
+  {
     "id": 15768,
     "titles": [
       {
@@ -349931,16 +350011,6 @@
         "type": 4,
         "language": "zh-Hant",
         "title": "我家有個魚乾妹 R"
-      }
-    ]
-  },
-  {
-    "id": 19023,
-    "titles": [
-      {
-        "type": 1,
-        "language": "en",
-        "title": "Himouto! Umaru-chanS"
       }
     ]
   },
@@ -399370,21 +399440,6 @@
     ]
   },
   {
-    "id": 18762,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Kengan Ashura (2024)"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "ケンガンアシュラ (20243)"
-      }
-    ]
-  },
-  {
     "id": 13477,
     "titles": [
       {
@@ -429181,16 +429236,6 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "黎明英雄传说：圣石之谜"
-      }
-    ]
-  },
-  {
-    "id": 19495,
-    "titles": [
-      {
-        "type": 1,
-        "language": "en",
-        "title": "Legends of the Three Realms"
       }
     ]
   },
@@ -476280,7 +476325,7 @@
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Nageki no aisukyandii"
+        "title": "Nageki no Ice Candy"
       },
       {
         "type": 4,
@@ -499755,26 +499800,6 @@
     ]
   },
   {
-    "id": 20442,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Oushun Jogakuin no Danyuu"
-      },
-      {
-        "type": 2,
-        "language": "ko",
-        "title": "오우슌 사립 여학교의 남배우"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "桜春女学院の男優"
-      }
-    ]
-  },
-  {
     "id": 8273,
     "titles": [
       {
@@ -518743,7 +518768,7 @@
     "id": 19009,
     "titles": [
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Rakshasa Street 4"
       },
@@ -518776,6 +518801,51 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "镇魂街 第四季"
+      }
+    ]
+  },
+  {
+    "id": 20604,
+    "titles": [
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Rakshasa Street 5"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Rakshasa Street 5th Season"
+      },
+      {
+        "type": 2,
+        "language": "x-zht",
+        "title": "Zhen Hun Jie 5"
+      },
+      {
+        "type": 2,
+        "language": "x-zht",
+        "title": "Zhen Hun Jie 5th Season"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Zhen Hun Jie Di Wu Ji"
+      },
+      {
+        "type": 2,
+        "language": "x-zht",
+        "title": "Zhen Hun Jie: Wangguo Fenzheng Pian"
+      },
+      {
+        "type": 2,
+        "language": "zh-Hans",
+        "title": "镇魂街 王国纷争篇"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "镇魂街 第五季"
       }
     ]
   },
@@ -558551,6 +558621,21 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "隋唐英雄传"
+      }
+    ]
+  },
+  {
+    "id": 20601,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Suieibu Kanojo ha Kashidashicyuu."
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "水泳部カノジョは貸出中。"
       }
     ]
   },
