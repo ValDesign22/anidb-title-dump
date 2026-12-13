@@ -113330,21 +113330,6 @@
     ]
   },
   {
-    "id": 17215,
-    "titles": [
-      {
-        "type": 1,
-        "language": "en",
-        "title": "Battlefield of the Crazy Empresses (2020)"
-      },
-      {
-        "type": 4,
-        "language": "zh",
-        "title": "战神狂妃：凤倾天下"
-      }
-    ]
-  },
-  {
     "id": 2210,
     "titles": [
       {
@@ -190016,21 +190001,6 @@
         "type": 4,
         "language": "ja",
         "title": "支配の教壇"
-      }
-    ]
-  },
-  {
-    "id": 17216,
-    "titles": [
-      {
-        "type": 1,
-        "language": "en",
-        "title": "Conspiracy of Love (2019)"
-      },
-      {
-        "type": 4,
-        "language": "zh",
-        "title": "谋爱上瘾"
       }
     ]
   },
@@ -271995,21 +271965,6 @@
     ]
   },
   {
-    "id": 17217,
-    "titles": [
-      {
-        "type": 1,
-        "language": "en",
-        "title": "Favour (2020)"
-      },
-      {
-        "type": 4,
-        "language": "zh",
-        "title": "宠宠欲动 第1季"
-      }
-    ]
-  },
-  {
     "id": 16410,
     "titles": [
       {
@@ -272321,21 +272276,6 @@
         "type": 4,
         "language": "ja",
         "title": "ふぇちかの!"
-      }
-    ]
-  },
-  {
-    "id": 17218,
-    "titles": [
-      {
-        "type": 1,
-        "language": "en",
-        "title": "Feel the Fairies (2020)"
-      },
-      {
-        "type": 4,
-        "language": "zh",
-        "title": "朝堂有妖气"
       }
     ]
   },
@@ -286691,6 +286631,26 @@
         "type": 4,
         "language": "zh-Hant",
         "title": "普通女高中生要做當地偶像 OVA"
+      }
+    ]
+  },
+  {
+    "id": 20607,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Futsuu no Keion Bu"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Girl Meets Rock!"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "ふつうの軽音部"
       }
     ]
   },
@@ -313721,21 +313681,6 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "魅力英雄"
-      }
-    ]
-  },
-  {
-    "id": 16464,
-    "titles": [
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "Glass"
-      },
-      {
-        "type": 1,
-        "language": "en",
-        "title": "Glass"
       }
     ]
   },
@@ -340990,21 +340935,6 @@
     ]
   },
   {
-    "id": 16721,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-zht",
-        "title": "Hei Mao Jing Zhan Zhi Fei Cui Zhi Xing"
-      },
-      {
-        "type": 4,
-        "language": "zh-Hans",
-        "title": "黑猫警长之翡翠之星"
-      }
-    ]
-  },
-  {
     "id": 17607,
     "titles": [
       {
@@ -341016,6 +340946,21 @@
         "type": 4,
         "language": "zh",
         "title": "黑猫警长 (2010)"
+      }
+    ]
+  },
+  {
+    "id": 16721,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Hei Mao Jing Zhang: Zhi Fei Cui Zhi Xing"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "黑猫警长之翡翠之星"
       }
     ]
   },
@@ -425709,8 +425654,18 @@
       },
       {
         "type": 4,
+        "language": "en",
+        "title": "Seeing Double"
+      },
+      {
+        "type": 4,
         "language": "ko",
         "title": "라온의 남자"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "罗温的男人"
       }
     ]
   },
@@ -446985,6 +446940,21 @@
     ]
   },
   {
+    "id": 17269,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Mahou Sensei Negima! Introduction Film"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "魔法先生ネギま! ～introduction Film～"
+      }
+    ]
+  },
+  {
     "id": 5868,
     "titles": [
       {
@@ -447011,21 +446981,6 @@
         "type": 4,
         "language": "ja",
         "title": "魔法先生ネギま! ~白き翼 ALA ALBA~"
-      }
-    ]
-  },
-  {
-    "id": 17269,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Mahou Sensei Negima!: Introduction Film"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "魔法先生ネギま! ～introduction Film～"
       }
     ]
   },
@@ -482365,21 +482320,6 @@
     ]
   },
   {
-    "id": 16465,
-    "titles": [
-      {
-        "type": 1,
-        "language": "en",
-        "title": "New Glass"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "New Glass"
-      }
-    ]
-  },
-  {
     "id": 16309,
     "titles": [
       {
@@ -488465,17 +488405,17 @@
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Nozomanu Fushi no Boukensha 2"
+        "title": "Nozomanu Fushi no Boukensha II"
       },
       {
         "type": 2,
         "language": "en",
-        "title": "The Unwanted Undead Adventurer 2"
+        "title": "The Unwanted Undead Adventurer II"
       },
       {
         "type": 4,
         "language": "ja",
-        "title": "望まぬ不死の冒険者 2"
+        "title": "望まぬ不死の冒険者II"
       }
     ]
   },
@@ -588756,21 +588696,6 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "我是不白吃"
-      }
-    ]
-  },
-  {
-    "id": 20482,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-zht",
-        "title": "Wo Yeye"
-      },
-      {
-        "type": 4,
-        "language": "zh-Hans",
-        "title": "我爷爷"
       }
     ]
   },
