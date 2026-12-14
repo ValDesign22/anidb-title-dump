@@ -224615,6 +224615,56 @@
     ]
   },
   {
+    "id": 20257,
+    "titles": [
+      {
+        "type": 2,
+        "language": "x-zht",
+        "title": "Di Ling Ai 2nd Season"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Di Ling Ai: Shui Xin Chan"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Divine Love 2"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Divine Love 2nd Season"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Divine Love: Entwined Water Hearts"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Divine Love: Water Heart Entwine"
+      },
+      {
+        "type": 2,
+        "language": "zh-Hans",
+        "title": "缔灵爱之默水玲珑2"
+      },
+      {
+        "type": 2,
+        "language": "zh-Hans",
+        "title": "缔灵爱之默水玲珑第二季"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "缔灵爱水心缠"
+      }
+    ]
+  },
+  {
     "id": 19488,
     "titles": [
       {
@@ -224641,46 +224691,6 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "缔灵爱之默水玲珑"
-      }
-    ]
-  },
-  {
-    "id": 20257,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-zht",
-        "title": "Di Ling Ai: Shui Xin Chan"
-      },
-      {
-        "type": 2,
-        "language": "en",
-        "title": "Divine Love 2"
-      },
-      {
-        "type": 2,
-        "language": "en",
-        "title": "Divine Love: Entwined Water Hearts"
-      },
-      {
-        "type": 2,
-        "language": "en",
-        "title": "Divine Love: Water Heart Entwine"
-      },
-      {
-        "type": 2,
-        "language": "zh-Hans",
-        "title": "缔灵爱之默水玲珑2"
-      },
-      {
-        "type": 2,
-        "language": "zh-Hans",
-        "title": "缔灵爱之默水玲珑第二季"
-      },
-      {
-        "type": 4,
-        "language": "zh-Hans",
-        "title": "缔灵爱水心缠"
       }
     ]
   },
@@ -225533,14 +225543,44 @@
         "title": "Diários de uma Apotecária: O Filme - O Tesouro da Imperatriz Falecida"
       },
       {
+        "type": 4,
+        "language": "de",
+        "title": "Die Tagebücher der Apothekerin: Der Schatz einer verstorbenen Dame"
+      },
+      {
         "type": 1,
         "language": "x-jat",
         "title": "Gekijouban Kusuriya no Hitorigoto: Bouhi no Hihou"
       },
       {
+        "type": 4,
+        "language": "it",
+        "title": "Il monologo della Speziale: Il tesoro della dama scomparsa"
+      },
+      {
+        "type": 4,
+        "language": "fr",
+        "title": "Les Carnets de l`apothicaire : Le Trésor de la dame disparue"
+      },
+      {
+        "type": 4,
+        "language": "es-419",
+        "title": "Los diarios de la boticaria: El tesoro de la dama fallecida"
+      },
+      {
+        "type": 4,
+        "language": "es",
+        "title": "Los diarios de la boticaria: El tesoro de la difunta dama"
+      },
+      {
         "type": 2,
         "language": "en",
         "title": "The Apothecary Diaries the Movie: The Deceased Empress` Treasure"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "The Apothecary Diaries: The Late Lady`s Treasure"
       },
       {
         "type": 4,
@@ -265526,6 +265566,26 @@
         "type": 4,
         "language": "ja",
         "title": "振り子"
+      }
+    ]
+  },
+  {
+    "id": 20609,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Exorcist no Kiyoshi-kun"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Ultimate Exorcist Kiyoshi"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "悪祓士のキヨシくん"
       }
     ]
   },
@@ -596646,6 +596706,21 @@
         "type": 4,
         "language": "ja",
         "title": "ゼーガペインSTA"
+      }
+    ]
+  },
+  {
+    "id": 20608,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Zeikin de Katta Hon"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "税金で買った本"
       }
     ]
   },
