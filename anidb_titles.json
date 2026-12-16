@@ -39280,6 +39280,31 @@
     ]
   },
   {
+    "id": 20569,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Above the Dome"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Qiongding Zhi Shang"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "穹顶之上"
+      },
+      {
+        "type": 2,
+        "language": "zh-Hans",
+        "title": "穹顶之上 AI漫剧版"
+      }
+    ]
+  },
+  {
     "id": 7027,
     "titles": [
       {
@@ -80398,7 +80423,7 @@
         "title": "Around 40 Kenja no Isekai Seikatsu Nikki"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "The Diary of a Middle-Aged Sage`s Carefree Life in Another World"
       },
@@ -81218,6 +81243,11 @@
     "id": 19064,
     "titles": [
       {
+        "type": 4,
+        "language": "en",
+        "title": "Arcanadea"
+      },
+      {
         "type": 1,
         "language": "x-jat",
         "title": "Arcanadea"
@@ -81343,7 +81373,7 @@
     "id": 19791,
     "titles": [
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Are You a Jirai Girl, Chihara-san?"
       },
@@ -102829,6 +102859,11 @@
       },
       {
         "type": 4,
+        "language": "ja",
+        "title": "俺が100日で王になる"
+      },
+      {
+        "type": 4,
         "language": "zh-Hans",
         "title": "百日成王"
       }
@@ -116803,7 +116838,7 @@
     "id": 20209,
     "titles": [
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Because I, the True Saint, was Banished, that Country Is Done For!"
       },
@@ -131823,6 +131858,11 @@
     "id": 19928,
     "titles": [
       {
+        "type": 4,
+        "language": "en",
+        "title": "Bless"
+      },
+      {
         "type": 1,
         "language": "x-jat",
         "title": "Bless"
@@ -137506,6 +137546,11 @@
         "type": 4,
         "language": "zh-Hant",
         "title": "劇場版 我內心的糟糕念頭"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "我心里危险的东西 剧场版"
       }
     ]
   },
@@ -142963,7 +143008,7 @@
         "title": "Boukensha License o Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita node Nonbiri Jinsei o Ouka Suru"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "I Lost My Adventurer`s License, but It`s Fine Because I Have an Adorable Daughter Now"
       },
@@ -206433,9 +206478,9 @@
         "title": "Game Sekai Tensei \"Dankatsu\": Gamer wa \"Dungeon Shuukatsu no Susume\" o \"Hajime kara\" Play Suru"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
-        "title": "Reincarnation in the Game World Dan-Katsu: Game Addict Plays \"Encouragement for Job Hunting in Dungeons\" From a \"New Game\""
+        "title": "Reincarnated in a World of Roleplaying Game Dan-Katsu: A Gamer Starts a New Game of \"Advices to Progress Through the Dungeons\""
       },
       {
         "type": 4,
@@ -227985,21 +228030,6 @@
     ]
   },
   {
-    "id": 20237,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Digimon (2027)"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "デジモン (2027)"
-      }
-    ]
-  },
-  {
     "id": 562,
     "titles": [
       {
@@ -228341,6 +228371,26 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "数码宝贝大冒险 我们的战争游戏!"
+      }
+    ]
+  },
+  {
+    "id": 20237,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Digimon Ao no Akashi"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Digimon Crest Azul"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "デジモンアオノアカシ"
       }
     ]
   },
@@ -238358,7 +238408,7 @@
         "title": "Doukyo Shite Iru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase Desu"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "My Sword Saint Master Is Too Cute to Live With!"
       },
@@ -242766,6 +242816,21 @@
         "type": 1,
         "language": "x-jat",
         "title": "Dreamland"
+      }
+    ]
+  },
+  {
+    "id": 20611,
+    "titles": [
+      {
+        "type": 1,
+        "language": "en",
+        "title": "Dreamland (2026)"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "ドリームランド"
       }
     ]
   },
@@ -286578,7 +286643,7 @@
         "title": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den (2027)"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the Maiden Court (2027)"
       },
@@ -324090,12 +324155,17 @@
       {
         "type": 1,
         "language": "x-zht",
-        "title": "Gui Jia Zhongkui"
+        "title": "Gui Jia Zhong Kui"
       },
       {
         "type": 4,
         "language": "zh-Hans",
         "title": "鬼甲钟馗"
+      },
+      {
+        "type": 2,
+        "language": "zh-Hans",
+        "title": "鬼甲钟馗 AI漫剧版"
       }
     ]
   },
@@ -345175,6 +345245,36 @@
     ]
   },
   {
+    "id": 20613,
+    "titles": [
+      {
+        "type": 1,
+        "language": "en",
+        "title": "Hero of Robots"
+      },
+      {
+        "type": 4,
+        "language": "zh",
+        "title": "機鬥勇者 機甲英雄"
+      }
+    ]
+  },
+  {
+    "id": 20614,
+    "titles": [
+      {
+        "type": 1,
+        "language": "en",
+        "title": "Hero of Robots 2nd Season"
+      },
+      {
+        "type": 4,
+        "language": "zh",
+        "title": "機鬥勇者 機甲英雄 第二季"
+      }
+    ]
+  },
+  {
     "id": 15785,
     "titles": [
       {
@@ -349523,7 +349623,7 @@
         "title": "Himekishi-sama no Himo"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "The Kept Man of the Princess Knight"
       },
@@ -372573,7 +372673,7 @@
     "id": 19574,
     "titles": [
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Inherit the Winds"
       },
@@ -376683,7 +376783,7 @@
         "title": "Isekai Tensei Soudouki"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Multi-mind Mayhem"
       },
@@ -377043,9 +377143,9 @@
         "title": "Isshiki-san wa Koi o Shiritai."
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
-        "title": "Isshiki-san Wants to Know About Love"
+        "title": "Isshiki-san Wants to Know Love"
       },
       {
         "type": 4,
@@ -381835,12 +381935,17 @@
       {
         "type": 1,
         "language": "x-zht",
-        "title": "Jie Mingdeng"
+        "title": "Jie Ming Deng"
       },
       {
         "type": 4,
         "language": "zh-Hans",
         "title": "借命灯"
+      },
+      {
+        "type": 2,
+        "language": "zh-Hans",
+        "title": "借命灯 AI漫剧版"
       }
     ]
   },
@@ -391088,7 +391193,7 @@
         "title": "Kaketa Tsuki no Mercedes: Kyuuketsuki no Kizoku ni Tensei Shitakedo Suterare Sounanode Dungeon o Seiha Suru"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat"
       },
@@ -391363,7 +391468,7 @@
         "title": "Kakunaru Ue wa"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Now That We Draw"
       },
@@ -409068,7 +409173,7 @@
         "title": "Kizuguchi to Houtai"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Wound & Bandage"
       },
@@ -419413,7 +419518,7 @@
         "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Medaka Kuroiwa Is Impervious to My Charms Season 2"
       },
@@ -442523,11 +442628,6 @@
         "title": "Made in Abyss (2026)"
       },
       {
-        "type": 2,
-        "language": "en",
-        "title": "Made in Abyss: Awakening Mystery"
-      },
-      {
         "type": 4,
         "language": "ja",
         "title": "メイドインアビス (2026)"
@@ -448853,7 +448953,7 @@
         "title": "Mairimashita! Iruma-kun: If Episode of Mafia"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition"
       },
@@ -449753,7 +449853,7 @@
         "title": "Majutsu o Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend"
       },
@@ -453598,7 +453698,7 @@
         "title": "Marriage Toxin (2027)"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Marriage Toxin (2027)"
       },
@@ -455518,9 +455618,9 @@
         "title": "Matsurika Kanri Den"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
-        "title": "The Tale of the Scholar-Official Matsurika"
+        "title": "Tales of Matsurika: The Girl Who Never Forgets"
       },
       {
         "type": 4,
@@ -481433,7 +481533,7 @@
         "title": "Neko to Ryuu (2027)"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "The Cat and the Dragon (2027)"
       },
@@ -490603,7 +490703,7 @@
         "title": "Odebu Akujo ni Tensei Shitara, Nazeka Last Boss Ouji-sama ni Shuuchaku Sarete Imasu"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me"
       },
@@ -494748,7 +494848,7 @@
         "title": "ONE PUNCH MAN (2027)"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "One Punch Man (2027)"
       },
@@ -516865,21 +516965,6 @@
     ]
   },
   {
-    "id": 20569,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-zht",
-        "title": "Qiongding Zhi Shang"
-      },
-      {
-        "type": 4,
-        "language": "zh-Hans",
-        "title": "穹顶之上"
-      }
-    ]
-  },
-  {
     "id": 19653,
     "titles": [
       {
@@ -537918,7 +538003,7 @@
         "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei Suru (2027)"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "The World`s Finest Assassin Gets Reincarnated in Another World as an Aristocrat (2027)"
       },
@@ -544667,6 +544752,11 @@
   {
     "id": 20405,
     "titles": [
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Shin Oishinbo"
+      },
       {
         "type": 1,
         "language": "x-jat",
@@ -555053,13 +555143,13 @@
     "id": 20521,
     "titles": [
       {
-        "type": 1,
-        "language": "x-jat",
+        "type": 4,
+        "language": "en",
         "title": "Spirit Circle"
       },
       {
-        "type": 2,
-        "language": "en",
+        "type": 1,
+        "language": "x-jat",
         "title": "Spirit Circle"
       },
       {
@@ -558458,7 +558548,7 @@
         "title": "Sudachi no Maou-jou"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "The Fledgling Demon Lord`s Starter Shop"
       },
@@ -569263,9 +569353,9 @@
     "id": 19880,
     "titles": [
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
-        "title": "The Eternal Fool`s Words of Wisdom"
+        "title": "The Eternal Fool`s Words of Wisdom: A Pawsitively Fantastic Adventure"
       },
       {
         "type": 1,
@@ -570701,6 +570791,31 @@
         "type": 4,
         "language": "ja",
         "title": "幽霊船"
+      }
+    ]
+  },
+  {
+    "id": 20570,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "The Portal of Awakening"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Tian Qi Zhi Men"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "天启之门"
+      },
+      {
+        "type": 2,
+        "language": "zh-Hans",
+        "title": "天启之门 AI漫剧版"
       }
     ]
   },
@@ -573026,21 +573141,6 @@
         "type": 1,
         "language": "x-jat",
         "title": "Thunderbolt Fantasy: Seiyuu Genka"
-      }
-    ]
-  },
-  {
-    "id": 20570,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-zht",
-        "title": "Tian Qi Zhi Men"
-      },
-      {
-        "type": 4,
-        "language": "zh-Hans",
-        "title": "天启之门"
       }
     ]
   },
