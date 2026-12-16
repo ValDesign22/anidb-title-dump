@@ -242028,6 +242028,11 @@
         "title": "Kairyuu to Yuubin`ya-san"
       },
       {
+        "type": 2,
+        "language": "en",
+        "title": "Pokémon: Dragonite and the Special Delivery"
+      },
+      {
         "type": 4,
         "language": "ja",
         "title": "カイリューとゆうびんやさん"
@@ -265581,6 +265586,11 @@
         "type": 4,
         "language": "en",
         "title": "Ultimate Exorcist Kiyoshi"
+      },
+      {
+        "type": 5,
+        "language": "ja",
+        "title": "エクソシストのキヨシくん"
       },
       {
         "type": 4,
@@ -337466,6 +337476,26 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "物理魔法使马修"
+      }
+    ]
+  },
+  {
+    "id": 20610,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Haru no Arashi to Monster"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Spring Storm and Monster"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "春の嵐とモンスター"
       }
     ]
   },
@@ -535628,6 +535658,11 @@
     "id": 20540,
     "titles": [
       {
+        "type": 4,
+        "language": "en",
+        "title": "Secret Jouju: Bijou of Star"
+      },
+      {
         "type": 1,
         "language": "x-kot",
         "title": "Secret Jouju: Byeol-ui Boseog"
@@ -537076,6 +537111,11 @@
         "type": 1,
         "language": "x-jat",
         "title": "Seiyoku Tsuyotsuyo The Animation"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Super Strong Sex Drive The Animation"
       },
       {
         "type": 2,
@@ -560807,6 +560847,11 @@
   {
     "id": 7904,
     "titles": [
+      {
+        "type": 2,
+        "language": "x-jat",
+        "title": "T.P. Sakura - Time Paladin Sakura - Jikū Bōeisen"
+      },
       {
         "type": 1,
         "language": "x-jat",
