@@ -72403,6 +72403,11 @@
         "title": "暗黒神伝承 武神"
       },
       {
+        "type": 2,
+        "language": "ja",
+        "title": "暗黒神伝承 武神 ～十六夜情話～"
+      },
+      {
         "type": 4,
         "language": "ja",
         "title": "暗黒神伝承 武神 Takegami"
@@ -393048,6 +393053,11 @@
         "title": "神さまのいない日曜日"
       },
       {
+        "type": 3,
+        "language": "ja",
+        "title": "神ない"
+      },
+      {
         "type": 4,
         "language": "zh-Hans",
         "title": "神不在的星期天"
@@ -469765,6 +469775,126 @@
     ]
   },
   {
+    "id": 15795,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Moon-led Journey Across Another World"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Tsuki ga Michibiku Isekai Douchuu"
+      },
+      {
+        "type": 3,
+        "language": "x-jat",
+        "title": "tsukimichi"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Tsukimichi: Moonlit Fantasy"
+      },
+      {
+        "type": 4,
+        "language": "ru",
+        "title": "Благословлённое лунным светом приключение в другом мире"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "月が導く異世界道中"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "月光下的异世界之旅"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "月光下的異世界之旅"
+      }
+    ]
+  },
+  {
+    "id": 16786,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Moon-led Journey Across Another World Second Act"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Tsuki ga Michibiku Isekai Douchuu Dai Ni Maku"
+      },
+      {
+        "type": 3,
+        "language": "x-jat",
+        "title": "tsukimichi 2"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Tsukimichi: Moonlit Fantasy Act Two"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Tsukimichi: Moonlit Fantasy Season 2"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "月が導く異世界道中 第二幕"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "月光下的异世界之旅 第二幕"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "月光下的異世界之旅 第二幕"
+      }
+    ]
+  },
+  {
+    "id": 18710,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Moon-led Journey Across Another World Third Act"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Tsuki ga Michibiku Isekai Douchuu Dai San Maku"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Tsukimichi: Moonlit Fantasy Season 3"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Tsukimichi: Moonlit Fantasy Third Act"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "月が導く異世界道中 第三幕"
+      }
+    ]
+  },
+  {
     "id": 16341,
     "titles": [
       {
@@ -490456,6 +490586,21 @@
         "type": 4,
         "language": "zh-Hant",
         "title": "小不點"
+      }
+    ]
+  },
+  {
+    "id": 20616,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Ochikobore Eji Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha."
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "落ちこぼれ衛士見習いの少年. (実は) 最強最悪の暗殺者."
       }
     ]
   },
@@ -516351,6 +516496,21 @@
         "type": 4,
         "language": "zh",
         "title": "潜艇总动员5：时光宝盒"
+      }
+    ]
+  },
+  {
+    "id": 20615,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Qian Ting Zong Dong Yuan: Xun Long"
+      },
+      {
+        "type": 4,
+        "language": "zh",
+        "title": "潜艇总动员：寻龙"
       }
     ]
   },
@@ -571869,6 +572029,16 @@
     "titles": [
       {
         "type": 4,
+        "language": "ja",
+        "title": "THE WORLD IS DANCING"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "The World Is Dancing"
+      },
+      {
+        "type": 4,
         "language": "en",
         "title": "The World Is Dancing"
       },
@@ -571878,12 +572048,7 @@
         "title": "THE WORLD IS DANCING 世界在起舞"
       },
       {
-        "type": 1,
-        "language": "x-jat",
-        "title": "World Is Dancing"
-      },
-      {
-        "type": 4,
+        "type": 2,
         "language": "ja",
         "title": "ワールド イズ ダンシング"
       }
@@ -578936,101 +579101,6 @@
         "type": 4,
         "language": "ja",
         "title": "追跡"
-      }
-    ]
-  },
-  {
-    "id": 15795,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Tsuki ga Michibiku Isekai Douchuu"
-      },
-      {
-        "type": 3,
-        "language": "x-jat",
-        "title": "tsukimichi"
-      },
-      {
-        "type": 4,
-        "language": "en",
-        "title": "Tsukimichi: Moonlit Fantasy"
-      },
-      {
-        "type": 4,
-        "language": "ru",
-        "title": "Благословлённое лунным светом приключение в другом мире"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "月が導く異世界道中"
-      },
-      {
-        "type": 4,
-        "language": "zh-Hans",
-        "title": "月光下的异世界之旅"
-      },
-      {
-        "type": 4,
-        "language": "zh-Hant",
-        "title": "月光下的異世界之旅"
-      }
-    ]
-  },
-  {
-    "id": 16786,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Tsuki ga Michibiku Isekai Douchuu Dai Ni Maku"
-      },
-      {
-        "type": 3,
-        "language": "x-jat",
-        "title": "tsukimichi 2"
-      },
-      {
-        "type": 4,
-        "language": "en",
-        "title": "Tsukimichi: Moonlit Fantasy Season 2"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "月が導く異世界道中 第二幕"
-      },
-      {
-        "type": 4,
-        "language": "zh-Hans",
-        "title": "月光下的异世界之旅 第二幕"
-      },
-      {
-        "type": 4,
-        "language": "zh-Hant",
-        "title": "月光下的異世界之旅 第二幕"
-      }
-    ]
-  },
-  {
-    "id": 18710,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Tsuki ga Michibiku Isekai Douchuu Dai San Maku"
-      },
-      {
-        "type": 4,
-        "language": "en",
-        "title": "Tsukimichi: Moonlit Fantasy Season 3"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "月が導く異世界道中 第三幕"
       }
     ]
   },
