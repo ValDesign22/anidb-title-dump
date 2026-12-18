@@ -39283,7 +39283,7 @@
     "id": 20569,
     "titles": [
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Above the Dome"
       },
@@ -203863,6 +203863,11 @@
         "title": "Dajiao Niu Meng Gongchang"
       },
       {
+        "type": 2,
+        "language": "x-unk",
+        "title": "https://myanimelist.net/anime/44177/Dajiao_Niu_Meng_Gongchang"
+      },
+      {
         "type": 4,
         "language": "zh-Hans",
         "title": "大角牛梦工场"
@@ -273641,6 +273646,36 @@
         "type": 4,
         "language": "ja",
         "title": "フィールドにそよぐ風"
+      }
+    ]
+  },
+  {
+    "id": 20618,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Fierce Sabre in the Snow"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Sword Snow Stride"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Warriors Brisk in Snow"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Xue Zhong Han Dao Xing"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "雪中悍刀行"
       }
     ]
   },
@@ -378165,11 +378200,16 @@
       {
         "type": 1,
         "language": "x-kot",
-        "title": "Ityeojin Hwangnyeoneun Pyeonghwaropge Salgo Sipeo (The forgotten Princess just wants Peace)"
+        "title": "Ityeojin Hwangnyeoneun Pyeonghwaropge Salgo Sipeo"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "The Forgotten Princess Wants to Live Peacefully"
       },
       {
         "type": 4,
-        "language": "ja",
+        "language": "ko",
         "title": "잊혀진 황녀는 평화롭게 살고 싶어"
       }
     ]
@@ -442775,6 +442815,26 @@
     ]
   },
   {
+    "id": 20617,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Mado (2027)"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Window Between Us"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "窓 (2027)"
+      }
+    ]
+  },
+  {
     "id": 16411,
     "titles": [
       {
@@ -499639,6 +499699,11 @@
       },
       {
         "type": 2,
+        "language": "en",
+        "title": "The Neighborhood Offering"
+      },
+      {
+        "type": 2,
         "language": "ko",
         "title": "이웃집의 산제물"
       },
@@ -517221,6 +517286,21 @@
         "type": 2,
         "language": "ja",
         "title": "クイズマジックアカデミー ~オリジナルアニメーション2~"
+      }
+    ]
+  },
+  {
+    "id": 20619,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Qu Ni de Dao"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "去你的岛"
       }
     ]
   },
