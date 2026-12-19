@@ -142225,6 +142225,21 @@
     ]
   },
   {
+    "id": 20622,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Bottle George"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "ボトルジョージ"
+      }
+    ]
+  },
+  {
     "id": 15729,
     "titles": [
       {
@@ -174980,15 +174995,10 @@
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Chiyu Mahou no Machigatta Tsukaikata 2"
+        "title": "Chiyu Mahou no Machigatta Tsukaikata Season 2"
       },
       {
         "type": 4,
-        "language": "en",
-        "title": "The Wrong Way to Use Healing Magic 2"
-      },
-      {
-        "type": 2,
         "language": "en",
         "title": "The Wrong Way to Use Healing Magic Season 2"
       },
@@ -175000,7 +175010,7 @@
       {
         "type": 4,
         "language": "ja",
-        "title": "治癒魔法の間違った使い方 2"
+        "title": "治癒魔法の間違った使い方 Season2"
       }
     ]
   },
@@ -264850,12 +264860,12 @@
       {
         "type": 1,
         "language": "x-jat",
-        "title": "Everyday Host (Zokuhen)"
+        "title": "Everyday Host (2027)"
       },
       {
         "type": 4,
         "language": "ja",
-        "title": "えぶりでいホスト (続編)"
+        "title": "えぶりでいホスト (2027)"
       }
     ]
   },
@@ -329601,6 +329611,11 @@
         "type": 4,
         "language": "ja",
         "title": "おしかけ! 爆乳ギャルハーレム性活"
+      },
+      {
+        "type": 2,
+        "language": "ja",
+        "title": "おしかけ！爆乳ギャルハーレム性活"
       }
     ]
   },
@@ -356225,6 +356240,26 @@
     ]
   },
   {
+    "id": 20620,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Hoshitabi Shounen"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Star Tripper"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "星旅少年"
+      }
+    ]
+  },
+  {
     "id": 4502,
     "titles": [
       {
@@ -358973,14 +359008,34 @@
         "title": "Huo Feng Liao Yuan 2nd Season"
       },
       {
+        "type": 2,
+        "language": "x-zht",
+        "title": "Huo Feng Liao Yuan Er"
+      },
+      {
         "type": 4,
         "language": "en",
         "title": "The Ravages of Time 2"
       },
       {
+        "type": 2,
+        "language": "en",
+        "title": "The Ravages of Time 2nd Season"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "The Ravages of Time Ⅱ"
+      },
+      {
         "type": 4,
         "language": "zh-Hans",
         "title": "火凤燎原 第二季"
+      },
+      {
+        "type": 2,
+        "language": "zh-Hans",
+        "title": "火凤燎原 贰"
       }
     ]
   },
@@ -379031,6 +379086,11 @@
         "type": 2,
         "language": "pl",
         "title": "Jaś i Magiczna Fasola"
+      },
+      {
+        "type": 4,
+        "language": "pt-BR",
+        "title": "João e o Pé de Feijão"
       },
       {
         "type": 2,
@@ -490923,6 +490983,11 @@
     "id": 20410,
     "titles": [
       {
+        "type": 3,
+        "language": "x-jat",
+        "title": "odeholo"
+      },
+      {
         "type": 1,
         "language": "x-jat",
         "title": "Odekake Hololive"
@@ -577346,6 +577411,26 @@
         "type": 4,
         "language": "ja",
         "title": "桃源暗鬼~日光・華厳の滝編~"
+      }
+    ]
+  },
+  {
+    "id": 20621,
+    "titles": [
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Tougen Anki: Nikko Kegon Falls Arc (2027)"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Tougen Anki: Nikkou Kegon no Taki Hen (2027)"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "桃源暗鬼~日光・華厳の滝編~ (2027)"
       }
     ]
   },
