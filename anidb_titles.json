@@ -54060,6 +54060,26 @@
     ]
   },
   {
+    "id": 20623,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Akari the Final Boss Girl"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Last Boss Shoujo Akari: Watashi Yori Tsuyoi Yatsu ni Ai ni Gendai ni Iku"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "ラスボス少女アカリ~ワタシより強いやつに会いに現代に行く~"
+      }
+    ]
+  },
+  {
     "id": 17402,
     "titles": [
       {
@@ -78786,6 +78806,41 @@
         "type": 4,
         "language": "ja",
         "title": "薬屋のひとりごと (2026)"
+      }
+    ]
+  },
+  {
+    "id": 19671,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Apothecary Diaries S4"
+      },
+      {
+        "type": 4,
+        "language": "pt",
+        "title": "Diários de uma Apotecária (2027)"
+      },
+      {
+        "type": 2,
+        "language": "x-unk",
+        "title": "Diários de uma Apotecária S4"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Kusuriya no Hitorigoto (2027)"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "The Apothecary Diaries (2027)"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "薬屋のひとりごと (2027)"
       }
     ]
   },
@@ -225570,36 +225625,6 @@
     ]
   },
   {
-    "id": 19671,
-    "titles": [
-      {
-        "type": 4,
-        "language": "pt",
-        "title": "Diários de uma Apotecária (2027)"
-      },
-      {
-        "type": 2,
-        "language": "x-unk",
-        "title": "Diários de uma Apotecária S4"
-      },
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Kusuriya no Hitorigoto (2027)"
-      },
-      {
-        "type": 4,
-        "language": "en",
-        "title": "The Apothecary Diaries (2027)"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "薬屋のひとりごと (2027)"
-      }
-    ]
-  },
-  {
     "id": 19670,
     "titles": [
       {
@@ -242836,21 +242861,6 @@
         "type": 1,
         "language": "x-jat",
         "title": "Dreamland"
-      }
-    ]
-  },
-  {
-    "id": 20611,
-    "titles": [
-      {
-        "type": 1,
-        "language": "en",
-        "title": "Dreamland (2026)"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "ドリームランド"
       }
     ]
   },
@@ -297786,6 +297796,26 @@
         "type": 4,
         "language": "ja",
         "title": "劇場版 BanG Dream! It`s MyGO!!!!!"
+      }
+    ]
+  },
+  {
+    "id": 20624,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Gekijouban Boku no Hero Academia"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "My Hero Academia the Movie"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "劇場版 僕のヒーローアカデミア"
       }
     ]
   },
@@ -509615,31 +509645,6 @@
     ]
   },
   {
-    "id": 15626,
-    "titles": [
-      {
-        "type": 3,
-        "language": "x-jat",
-        "title": "pm ona: poketoon"
-      },
-      {
-        "type": 4,
-        "language": "en",
-        "title": "PokeToon"
-      },
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "PokeToon"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "POKÉTOON"
-      }
-    ]
-  },
-  {
     "id": 9871,
     "titles": [
       {
@@ -510646,6 +510651,26 @@
         "type": 4,
         "language": "ja",
         "title": "POKER"
+      }
+    ]
+  },
+  {
+    "id": 15626,
+    "titles": [
+      {
+        "type": 4,
+        "language": "en",
+        "title": "PokeToon"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "PokeToon"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "POKÉTOON"
       }
     ]
   },
@@ -559056,6 +559081,21 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "隋唐英雄传"
+      }
+    ]
+  },
+  {
+    "id": 20625,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Suieibu Kanojo ha Kashidashicyuu"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "水泳部カノジョは貸出中"
       }
     ]
   },
