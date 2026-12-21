@@ -75000,6 +75000,26 @@
     ]
   },
   {
+    "id": 20626,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Ao Ashi Season 2 (2027)"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Aoashi Season 2 (2027)"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "アオアシ Season2 (2027)"
+      }
+    ]
+  },
+  {
     "id": 826,
     "titles": [
       {
@@ -205105,6 +205125,26 @@
     ]
   },
   {
+    "id": 20627,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Dan Da Dan the Movie"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Gekijouban Dan Da Dan"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "劇場版ダンダダン"
+      }
+    ]
+  },
+  {
     "id": 1653,
     "titles": [
       {
@@ -303605,26 +303645,6 @@
     ]
   },
   {
-    "id": 20536,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Gekijouban Spy x Family"
-      },
-      {
-        "type": 2,
-        "language": "en",
-        "title": "Spy x Family the Movie"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "劇場版 SPY×FAMILY"
-      }
-    ]
-  },
-  {
     "id": 17785,
     "titles": [
       {
@@ -321925,6 +321945,31 @@
     ]
   },
   {
+    "id": 19167,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Green Yuri"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Ki ni Natteru Hito ga Otoko ja Nakatta"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "The Guy She Was Interested In Wasn`t a Guy at All"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "気になってる人が男じゃなかった"
+      }
+    ]
+  },
+  {
     "id": 14324,
     "titles": [
       {
@@ -331785,6 +331830,11 @@
       {
         "type": 4,
         "language": "en",
+        "title": "My First Girlfriend Is a Gal"
+      },
+      {
+        "type": 4,
+        "language": "de",
         "title": "My First Girlfriend Is a Gal"
       },
       {
@@ -396685,6 +396735,21 @@
     ]
   },
   {
+    "id": 20628,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Katekyou Hitman Reborn! (Shin Project)"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "家庭教師ヒットマンREBORN! (新プロジェクト)"
+      }
+    ]
+  },
+  {
     "id": 7147,
     "titles": [
       {
@@ -398996,6 +399061,11 @@
         "type": 4,
         "language": "en",
         "title": "Tales of Wedding Rings Season 2"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "婚戒物語 第二季"
       },
       {
         "type": 4,
@@ -401631,26 +401701,6 @@
         "type": 4,
         "language": "ja",
         "title": "気になるルームメイト"
-      }
-    ]
-  },
-  {
-    "id": 19167,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Ki ni Natteru Hito ga Otoko ja Nakatta"
-      },
-      {
-        "type": 4,
-        "language": "en",
-        "title": "The Guy She Was Interested In Wasn`t a Guy at All"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "気になってる人が男じゃなかった"
       }
     ]
   },
@@ -556295,6 +556345,26 @@
     ]
   },
   {
+    "id": 20536,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Spy x Family the Movie 2"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Spy x Family the Movie 2"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "SPY×FAMILY THE MOVIE 2"
+      }
+    ]
+  },
+  {
     "id": 19740,
     "titles": [
       {
@@ -564576,6 +564646,26 @@
         "type": 4,
         "language": "ja",
         "title": "誕生日のチャチャチャ"
+      }
+    ]
+  },
+  {
+    "id": 20630,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Tank Chair Season 2"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "TANK CHAIR SEASON2"
+      },
+      {
+        "type": 6,
+        "language": "ja",
+        "title": "TANK CHAIR-戦車椅子- SEASON2"
       }
     ]
   },
