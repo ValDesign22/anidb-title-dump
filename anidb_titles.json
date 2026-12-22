@@ -7010,6 +7010,21 @@
     ]
   },
   {
+    "id": 20632,
+    "titles": [
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "「Fate/Grand Order」11th Anniversary Movie -Cosmos in the Lostbelt-"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Fate/Grand Order 11th Anniversary Movie: Cosmos in the Lostbelt"
+      }
+    ]
+  },
+  {
     "id": 9043,
     "titles": [
       {
@@ -77153,7 +77168,7 @@
         "title": "Aoshi Jiuchong Tian"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Transcending the Nine Heavens"
       },
@@ -113237,6 +113252,11 @@
   {
     "id": 20564,
     "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Battle Through the Heavens Movie Duel of the Two Dou Emperors"
+      },
       {
         "type": 2,
         "language": "en",
@@ -467550,6 +467570,21 @@
     ]
   },
   {
+    "id": 20631,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita no ni Doushite Kou Natta"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～"
+      }
+    ]
+  },
+  {
     "id": 17005,
     "titles": [
       {
@@ -504546,6 +504581,106 @@
         "type": 4,
         "language": "ja",
         "title": "ペコラ"
+      }
+    ]
+  },
+  {
+    "id": 16866,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Peculiar Kin"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Shenmi Shijie Lixian Ji"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Yugo Lala"
+      },
+      {
+        "type": 4,
+        "language": "zh",
+        "title": "神秘世界历险记"
+      }
+    ]
+  },
+  {
+    "id": 16867,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Peculiar Kin 2"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Shenmi Shijie Lixian Ji 2"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Yugo Lala 2"
+      },
+      {
+        "type": 4,
+        "language": "zh",
+        "title": "神秘世界历险记2"
+      }
+    ]
+  },
+  {
+    "id": 16868,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Peculiar Kin 3"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Shenmi Shijie Lixian Ji 3"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Yugo Lala 3"
+      },
+      {
+        "type": 4,
+        "language": "zh",
+        "title": "神秘世界历险记3"
+      }
+    ]
+  },
+  {
+    "id": 16869,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Peculiar Kin 4"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Shenmi Shijie Lixian Ji 4"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Yugo Lala 4"
+      },
+      {
+        "type": 4,
+        "language": "zh",
+        "title": "神秘世界历险记4"
       }
     ]
   },
@@ -543121,66 +543256,6 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "深空彼岸"
-      }
-    ]
-  },
-  {
-    "id": 16866,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Shenmi Shijie Lixian Ji"
-      },
-      {
-        "type": 4,
-        "language": "zh",
-        "title": "神秘世界历险记"
-      }
-    ]
-  },
-  {
-    "id": 16867,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-zht",
-        "title": "Shenmi Shijie Lixian Ji 2"
-      },
-      {
-        "type": 4,
-        "language": "zh",
-        "title": "神秘世界历险记2"
-      }
-    ]
-  },
-  {
-    "id": 16868,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-zht",
-        "title": "Shenmi Shijie Lixian Ji 3"
-      },
-      {
-        "type": 4,
-        "language": "zh",
-        "title": "神秘世界历险记3"
-      }
-    ]
-  },
-  {
-    "id": 16869,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-zht",
-        "title": "Shenmi Shijie Lixian Ji 4"
-      },
-      {
-        "type": 4,
-        "language": "zh",
-        "title": "神秘世界历险记4"
       }
     ]
   },
