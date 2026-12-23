@@ -2145,7 +2145,7 @@
       {
         "type": 4,
         "language": "fr",
-        "title": "Le Garçon et le Héron"
+        "title": "Le garçon et le héron"
       },
       {
         "type": 4,
@@ -153618,6 +153618,11 @@
         "title": "Call of the Night - Il richiamo della notte"
       },
       {
+        "type": 3,
+        "language": "en",
+        "title": "COTN"
+      },
+      {
         "type": 1,
         "language": "x-jat",
         "title": "Yofukashi no Uta"
@@ -237375,6 +237380,11 @@
       {
         "type": 4,
         "language": "it",
+        "title": "Dororo"
+      },
+      {
+        "type": 4,
+        "language": "fr",
         "title": "Dororo"
       },
       {
@@ -371209,6 +371219,11 @@
       },
       {
         "type": 4,
+        "language": "fr",
+        "title": "In the Land of Leadale"
+      },
+      {
+        "type": 4,
         "language": "de",
         "title": "In the Land of Leadale"
       },
@@ -472315,6 +472330,21 @@
     ]
   },
   {
+    "id": 20633,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Mukuchi de Bakunyuu na Neko-kei Osananajimi ga Ura de wa Hatsujou Dosukebe Mode de Ore ni Natsuite Kurunda ga!?"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "無口で爆乳な猫系幼馴染が裏では発情ドスケベモードで俺に懐いてくるんだが!?"
+      }
+    ]
+  },
+  {
     "id": 18254,
     "titles": [
       {
@@ -505818,6 +505848,11 @@
         "title": "Pet"
       },
       {
+        "type": 4,
+        "language": "fr",
+        "title": "Pet"
+      },
+      {
         "type": 2,
         "language": "ru",
         "title": "Питомец"
@@ -529850,6 +529885,11 @@
       {
         "type": 4,
         "language": "en",
+        "title": "Vinland Saga"
+      },
+      {
+        "type": 4,
+        "language": "fr",
         "title": "Vinland Saga"
       },
       {
