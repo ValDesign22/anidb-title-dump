@@ -32325,6 +32325,26 @@
     ]
   },
   {
+    "id": 20635,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "A Returner`s Magic Should Be Special 3"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Kikansha no Mahou wa Tokubetsu Desu 3"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "帰還者の魔法は特別です 3"
+      }
+    ]
+  },
+  {
     "id": 17583,
     "titles": [
       {
@@ -368510,6 +368530,21 @@
     ]
   },
   {
+    "id": 20634,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Ikkitousen: Archetype Advent"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "一騎当千 Archetype Advent"
+      }
+    ]
+  },
+  {
     "id": 1678,
     "titles": [
       {
@@ -522815,6 +522850,26 @@
     ]
   },
   {
+    "id": 20636,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Reincarnated as a Sword III"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Tensei Shitara Ken Deshita III"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "転生したら剣でした III"
+      }
+    ]
+  },
+  {
     "id": 16381,
     "titles": [
       {
@@ -567810,6 +567865,26 @@
     ]
   },
   {
+    "id": 20638,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Tensei Shitara Slime Datta Ken Dai 4 Ki (2028)"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "That Time I Got Reincarnated as a Slime (2028)"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "転生したらスライムだった件 第4期 (2028)"
+      }
+    ]
+  },
+  {
     "id": 20416,
     "titles": [
       {
@@ -570731,6 +570806,26 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "万域之王"
+      }
+    ]
+  },
+  {
+    "id": 20637,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Thug Arc"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life o Ouka Suru. Ore wa Buki dake Janaku, Arayuru Mono ni \"Kyouka Point\" o Fuyo Dekirushi, Ore no Ishi de Itsu demo Kouka o Kaijo Dekiru Kedo, Nokotta Hitotachi Daijoubu? Hangure Hen"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する. ~俺は武器だけじゃなく, あらゆるものに『強化ポイント』を付与できるし, 俺の意思でいつでも効果を解除できるけど, 残った人たち大丈夫?~ 半グレ編"
       }
     ]
   },
