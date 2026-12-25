@@ -78844,6 +78844,16 @@
       },
       {
         "type": 4,
+        "language": "fr",
+        "title": "Les Carnets de l`Apothicaire (2026)"
+      },
+      {
+        "type": 2,
+        "language": "fr",
+        "title": "Les Carnets de l`Apothicaire Saison 3"
+      },
+      {
+        "type": 4,
         "language": "es",
         "title": "Los diarios de la boticaria Temporada 3"
       },
@@ -282233,14 +282243,29 @@
         "title": "Frieren - Oltre la fine del viaggio (2026)"
       },
       {
+        "type": 4,
+        "language": "fr",
+        "title": "Frieren (2026)"
+      },
+      {
         "type": 2,
         "language": "en",
+        "title": "Frieren 2"
+      },
+      {
+        "type": 2,
+        "language": "fr",
         "title": "Frieren 2"
       },
       {
         "type": 4,
         "language": "pt",
         "title": "Frieren e a Jornada para o Além (2026)"
+      },
+      {
+        "type": 2,
+        "language": "fr",
+        "title": "Frieren Saison 2"
       },
       {
         "type": 4,
@@ -556471,6 +556496,11 @@
         "type": 4,
         "language": "zh-Hant",
         "title": "SPY×FAMILY 間諜家家酒 Season 3"
+      },
+      {
+        "type": 3,
+        "language": "en",
+        "title": "sxf s3"
       },
       {
         "type": 4,
