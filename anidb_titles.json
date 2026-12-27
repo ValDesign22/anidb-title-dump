@@ -34145,6 +34145,26 @@
     ]
   },
   {
+    "id": 20645,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "A Tale of the Secret Saint 2"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Tensei Shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu 2"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "転生した大聖女は, 聖女であることをひた隠す 2"
+      }
+    ]
+  },
+  {
     "id": 14045,
     "titles": [
       {
@@ -129626,6 +129646,26 @@
         "type": 4,
         "language": "ja",
         "title": "ブラックチャンネル"
+      }
+    ]
+  },
+  {
+    "id": 20644,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Black Clover Final Season"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Black Clover Final Season"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "ブラッククローバー Final Season"
       }
     ]
   },
@@ -324675,6 +324715,21 @@
     ]
   },
   {
+    "id": 20642,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Guimi Zhi Zhu: Wu Mian Ren Pian"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Lord of Mysteries Season 2"
+      }
+    ]
+  },
+  {
     "id": 6331,
     "titles": [
       {
@@ -483071,6 +483126,21 @@
         "type": 4,
         "language": "ko",
         "title": "뉴 게임!!"
+      }
+    ]
+  },
+  {
+    "id": 20643,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "New Glass: The Movie"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "New Glass: The Movie"
       }
     ]
   },
