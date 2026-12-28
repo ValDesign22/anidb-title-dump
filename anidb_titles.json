@@ -39625,6 +39625,26 @@
     ]
   },
   {
+    "id": 20646,
+    "titles": [
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Absolute Resonance"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Wan Xiang Zhi Wang"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "万相之王"
+      }
+    ]
+  },
+  {
     "id": 9346,
     "titles": [
       {
@@ -75691,6 +75711,26 @@
         "type": 4,
         "language": "ja",
         "title": "アオのハコ (2026)"
+      }
+    ]
+  },
+  {
+    "id": 20647,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Ao no Hako Season 3"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Blue Box Season 3"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "アオのハコ Season3"
       }
     ]
   },
@@ -176505,6 +176545,21 @@
     ]
   },
   {
+    "id": 20648,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Chou Kaguya Meshi!"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "超かぐやメシ!"
+      }
+    ]
+  },
+  {
     "id": 2577,
     "titles": [
       {
@@ -223271,6 +223326,11 @@
         "type": 1,
         "language": "x-jat",
         "title": "Meitantei Conan: Highway no Datenshi"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "名偵探柯南：高速公路的墮天使"
       },
       {
         "type": 4,
@@ -284051,11 +284111,6 @@
         "type": 4,
         "language": "en",
         "title": "Full Clearing Another World Under a Goddess with Zero Believers"
-      },
-      {
-        "type": 2,
-        "language": "ja",
-        "title": "Shinja Zero"
       },
       {
         "type": 1,
@@ -533320,6 +533375,21 @@
     ]
   },
   {
+    "id": 20649,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "San Ti Duanpian Ji: Pingxing Zhi Jing"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "三体短篇集：平行之境"
+      }
+    ]
+  },
+  {
     "id": 19759,
     "titles": [
       {
@@ -588770,6 +588840,36 @@
     ]
   },
   {
+    "id": 20463,
+    "titles": [
+      {
+        "type": 2,
+        "language": "fr",
+        "title": "Welcome to Yu-hachi`s House!"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Yuu-san Chi! from Yuu-hachi"
+      },
+      {
+        "type": 2,
+        "language": "x-jat",
+        "title": "Yuusanchi! from Yuu-hachi"
+      },
+      {
+        "type": 2,
+        "language": "x-jat",
+        "title": "Yuusanchi! from Yuuhachi"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "ゆうさんち! from 遊ハち"
+      }
+    ]
+  },
+  {
     "id": 8988,
     "titles": [
       {
@@ -596981,31 +597081,6 @@
         "type": 4,
         "language": "ja",
         "title": "夕の魔法"
-      }
-    ]
-  },
-  {
-    "id": 20463,
-    "titles": [
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Yuu-san Chi! from Yuu-hachi"
-      },
-      {
-        "type": 2,
-        "language": "x-jat",
-        "title": "Yuusanchi! from Yuu-hachi"
-      },
-      {
-        "type": 2,
-        "language": "x-jat",
-        "title": "Yuusanchi! from Yuuhachi"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "ゆうさんち! from 遊ハち"
       }
     ]
   },
