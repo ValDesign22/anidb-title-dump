@@ -340141,6 +340141,11 @@
         "type": 1,
         "language": "x-jat",
         "title": "Karada ni Ii Otoko"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "カラダにイイ男"
       }
     ]
   },
@@ -483785,6 +483790,21 @@
     ]
   },
   {
+    "id": 20650,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Next Gridman Project"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "NEXT GRIDMAN PROJECT"
+      }
+    ]
+  },
+  {
     "id": 8693,
     "titles": [
       {
@@ -533381,6 +533401,11 @@
         "type": 1,
         "language": "x-zht",
         "title": "San Ti Duanpian Ji: Pingxing Zhi Jing"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Three-Body Animated Anthology: Parallel Realms"
       },
       {
         "type": 4,
