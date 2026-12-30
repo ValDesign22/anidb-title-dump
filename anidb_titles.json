@@ -119403,6 +119403,11 @@
         "title": "Bereinkarnasi Malah Menjadi Slime: Mimpi Coleus"
       },
       {
+        "type": 4,
+        "language": "fr",
+        "title": "Moi, quand je me réincarne en Slime : Le rêve de Coléus"
+      },
+      {
         "type": 1,
         "language": "x-jat",
         "title": "Tensei Shitara Slime Datta Ken: Coleus no Yume"
@@ -219296,6 +219301,21 @@
         "type": 2,
         "language": "zh-Hans",
         "title": "鬼泣"
+      }
+    ]
+  },
+  {
+    "id": 20651,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "DemVAMPS"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "デヴァンプス"
       }
     ]
   },
