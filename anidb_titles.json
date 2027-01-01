@@ -32319,6 +32319,11 @@
       },
       {
         "type": 4,
+        "language": "zh-Hans",
+        "title": "重生者的魔法一定要特別 第二季"
+      },
+      {
+        "type": 4,
         "language": "zh-Hant",
         "title": "重生者的魔法一定要特別 第二季"
       }
@@ -33688,7 +33693,17 @@
         "title": "Onaji Zemi no Someya-san ga Sexy Joyuu Datta Hanashi."
       },
       {
+        "type": 2,
+        "language": "ja",
+        "title": "同じゼミの染谷さんがAV女優だった話。"
+      },
+      {
         "type": 4,
+        "language": "ja",
+        "title": "同じゼミの染谷さんがセクシー女優だった話."
+      },
+      {
+        "type": 2,
         "language": "ja",
         "title": "同じゼミの染谷さんがセクシー女優だった話。"
       }
@@ -36241,6 +36256,11 @@
         "type": 4,
         "language": "ja",
         "title": "野生のラスボスが現れた! (2026)"
+      },
+      {
+        "type": 2,
+        "language": "zh-Hans",
+        "title": "野生的大魔王出现了！ 第二季"
       },
       {
         "type": 2,
@@ -111140,6 +111160,56 @@
     ]
   },
   {
+    "id": 17753,
+    "titles": [
+      {
+        "type": 4,
+        "language": "pl",
+        "title": "Barwy dźwięków"
+      },
+      {
+        "type": 4,
+        "language": "es-CA",
+        "title": "El teu color"
+      },
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Kimi no Iro"
+      },
+      {
+        "type": 4,
+        "language": "en",
+        "title": "The Colors Within"
+      },
+      {
+        "type": 4,
+        "language": "es",
+        "title": "Tu color"
+      },
+      {
+        "type": 4,
+        "language": "fr",
+        "title": "Your Color"
+      },
+      {
+        "type": 4,
+        "language": "bg",
+        "title": "Цветовете отвътре"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "きみの色"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hant",
+        "title": "你的顏色"
+      }
+    ]
+  },
+  {
     "id": 11630,
     "titles": [
       {
@@ -185274,6 +185344,11 @@
       },
       {
         "type": 2,
+        "language": "ja",
+        "title": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす"
+      },
+      {
+        "type": 2,
         "language": "zh-Hant",
         "title": "滑鼠游標好像變得能操控現實，那我要點瘋狂點擊女孩子"
       }
@@ -257091,51 +257166,6 @@
         "type": 4,
         "language": "ja",
         "title": "股人タクシー"
-      }
-    ]
-  },
-  {
-    "id": 17753,
-    "titles": [
-      {
-        "type": 4,
-        "language": "es-CA",
-        "title": "El teu color"
-      },
-      {
-        "type": 1,
-        "language": "x-jat",
-        "title": "Kimi no Iro"
-      },
-      {
-        "type": 4,
-        "language": "en",
-        "title": "The Colors Within"
-      },
-      {
-        "type": 4,
-        "language": "es",
-        "title": "Tu color"
-      },
-      {
-        "type": 4,
-        "language": "fr",
-        "title": "Your Color"
-      },
-      {
-        "type": 4,
-        "language": "bg",
-        "title": "Цветовете отвътре"
-      },
-      {
-        "type": 4,
-        "language": "ja",
-        "title": "きみの色"
-      },
-      {
-        "type": 4,
-        "language": "zh-Hant",
-        "title": "你的顏色"
       }
     ]
   },
@@ -409679,6 +409709,11 @@
       },
       {
         "type": 4,
+        "language": "zh-Hans",
+        "title": "黑化吧！圣女大人 第二季"
+      },
+      {
+        "type": 4,
         "language": "zh-Hant",
         "title": "黑化吧！聖女大人 第二季"
       }
@@ -429761,6 +429796,41 @@
         "type": 4,
         "language": "zh-Hans",
         "title": "缥缈剑仙传"
+      }
+    ]
+  },
+  {
+    "id": 20652,
+    "titles": [
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Legend of the Heroes and Immortals of Min Capital: Jinggu"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "Legends of Mindu`s Heroes and Immortals: Jinggu"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Mindu Xiaxian Zhuan: Jinggu"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "The Jinggu Story from the Legends of Min Capital’s Heroes and Immortals"
+      },
+      {
+        "type": 2,
+        "language": "en",
+        "title": "The Legend of Jinggu, the Immortal Heroine of Mindu"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "闽都侠仙传之靖姑"
       }
     ]
   },
@@ -557446,6 +557516,26 @@
         "type": 2,
         "language": "ja",
         "title": "スターフォックス ゼロ ザ・バトル・ビギンズ"
+      }
+    ]
+  },
+  {
+    "id": 20653,
+    "titles": [
+      {
+        "type": 4,
+        "language": "en",
+        "title": "Star Gate"
+      },
+      {
+        "type": 1,
+        "language": "x-zht",
+        "title": "Xing Men"
+      },
+      {
+        "type": 4,
+        "language": "zh-Hans",
+        "title": "星门"
       }
     ]
   },
