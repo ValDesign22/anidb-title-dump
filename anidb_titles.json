@@ -93620,6 +93620,21 @@
     ]
   },
   {
+    "id": 20654,
+    "titles": [
+      {
+        "type": 1,
+        "language": "x-jat",
+        "title": "Atashinchi Next (2026)"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "あたしンちNEXT (2026)"
+      }
+    ]
+  },
+  {
     "id": 18554,
     "titles": [
       {
@@ -146068,7 +146083,7 @@
     "id": 19531,
     "titles": [
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Bride of the Barrier Master"
       },
@@ -155668,13 +155683,13 @@
     "id": 16123,
     "titles": [
       {
-        "type": 4,
-        "language": "ja",
+        "type": 1,
+        "language": "en",
         "title": "Candy.zip"
       },
       {
-        "type": 1,
-        "language": "en",
+        "type": 4,
+        "language": "ja",
         "title": "Candy.zip"
       }
     ]
@@ -198068,14 +198083,14 @@
     "id": 16405,
     "titles": [
       {
-        "type": 4,
-        "language": "ja",
-        "title": "CRYSTAL CLEAR"
-      },
-      {
         "type": 1,
         "language": "en",
         "title": "Crystal Clear"
+      },
+      {
+        "type": 4,
+        "language": "ja",
+        "title": "CRYSTAL CLEAR"
       }
     ]
   },
@@ -221421,6 +221436,11 @@
         "type": 4,
         "language": "es",
         "title": "Destellos del mañana"
+      },
+      {
+        "type": 4,
+        "language": "fr",
+        "title": "Étincelles de demain"
       },
       {
         "type": 2,
@@ -314378,13 +314398,13 @@
     "id": 16463,
     "titles": [
       {
-        "type": 4,
-        "language": "ja",
+        "type": 1,
+        "language": "en",
         "title": "Glass The Movie"
       },
       {
-        "type": 1,
-        "language": "en",
+        "type": 4,
+        "language": "ja",
         "title": "Glass The Movie"
       }
     ]
@@ -351183,7 +351203,7 @@
         "title": "Hirayasumi"
       },
       {
-        "type": 2,
+        "type": 4,
         "language": "en",
         "title": "Hirayasumi"
       },
@@ -456378,13 +456398,13 @@
     "id": 16001,
     "titles": [
       {
-        "type": 4,
-        "language": "ja",
+        "type": 1,
+        "language": "x-jat",
         "title": "May"
       },
       {
-        "type": 1,
-        "language": "x-jat",
+        "type": 4,
+        "language": "ja",
         "title": "May"
       }
     ]
